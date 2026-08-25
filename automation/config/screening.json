@@ -1,0 +1,74 @@
+[
+  {
+    "layer": "Sanctions & Denied Parties",
+    "data_sources": "OFAC SDN, EU Consolidated, UN, HMT, BIS Entity, DPL, DTC",
+    "frequency": "Real-time per transaction",
+    "blocking": "Yes",
+    "effective": "Current",
+    "threshold": "85% confidence",
+    "escalation": "Compliance officer + legal"
+  },
+  {
+    "layer": "Export Control Classification",
+    "data_sources": "EAR CCL, ITAR USML, EU Dual-Use Reg 2021/821",
+    "frequency": "Per product + destination",
+    "blocking": "Yes",
+    "effective": "Current",
+    "threshold": "Exact match",
+    "escalation": "Export control manager"
+  },
+  {
+    "layer": "End-Use / End-User Verification",
+    "data_sources": "Military end-user lists, nuclear lists, diversion risk DB",
+    "frequency": "Per transaction",
+    "blocking": "Yes",
+    "effective": "Current",
+    "threshold": "Risk score > 7/10",
+    "escalation": "Compliance officer + sales"
+  },
+  {
+    "layer": "Anti-Bribery & AML",
+    "data_sources": "PEP lists, adverse media, shell company indicators",
+    "frequency": "Per intermediary/agent",
+    "blocking": "No",
+    "effective": "Current",
+    "threshold": "Medium+ risk",
+    "escalation": "Legal + compliance"
+  },
+  {
+    "layer": "EUDR Deforestation",
+    "data_sources": "EU TRACES, geolocation data, supplier declarations",
+    "frequency": "Per shipment to EU",
+    "blocking": "Yes",
+    "effective": "2026+",
+    "threshold": "Missing data",
+    "escalation": "Supply chain manager"
+  },
+  {
+    "layer": "EU CBAM",
+    "data_sources": "CBAM portal, emissions data, product category",
+    "frequency": "Quarterly reporting",
+    "blocking": "Yes",
+    "effective": "2026+",
+    "threshold": "Missing declaration",
+    "escalation": "Sustainability officer"
+  },
+  {
+    "layer": "US UFLPA Forced Labor",
+    "data_sources": "UFLPA entity list, supply chain tier mapping",
+    "frequency": "Per shipment to US",
+    "blocking": "Yes",
+    "effective": "Current",
+    "threshold": "Supplier on list",
+    "escalation": "Supply chain + legal"
+  },
+  {
+    "layer": "Country Embargo Check",
+    "data_sources": "National embargo lists, UN sanctions",
+    "frequency": "Per destination",
+    "blocking": "Yes",
+    "effective": "Current",
+    "threshold": "Country on list",
+    "escalation": "Legal + compliance"
+  }
+]

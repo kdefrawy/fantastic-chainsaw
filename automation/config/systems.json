@@ -1,0 +1,142 @@
+[
+  {
+    "system": "SAP / Oracle / NetSuite",
+    "type": "Internal",
+    "method": "REST/SOAP API or IDoc",
+    "data_flow": "Orders, products, customers, pricing",
+    "priority": "High"
+  },
+  {
+    "system": "Manhattan / Blue Yonder WMS",
+    "type": "Internal",
+    "method": "API or message queue",
+    "data_flow": "Inventory, picking, weights, dimensions",
+    "priority": "High"
+  },
+  {
+    "system": "SAP TM / o9 / BluJay TMS",
+    "type": "Internal",
+    "method": "API integration",
+    "data_flow": "Freight planning, carrier selection",
+    "priority": "Medium"
+  },
+  {
+    "system": "PLM / PIM",
+    "type": "Internal",
+    "method": "API or file export",
+    "data_flow": "Product specs, SDS, technical docs",
+    "priority": "Medium"
+  },
+  {
+    "system": "US CBP ACE",
+    "type": "External",
+    "method": "ABI broker API or direct",
+    "data_flow": "Export declarations, EEI, status",
+    "priority": "High"
+  },
+  {
+    "system": "UK HMRC CDS",
+    "type": "External",
+    "method": "Customs broker API or direct",
+    "data_flow": "Customs declarations, GVMS, status",
+    "priority": "High"
+  },
+  {
+    "system": "EU ICS2 / NCTS",
+    "type": "External",
+    "method": "Direct customs API or broker",
+    "data_flow": "Security declarations, transit",
+    "priority": "High"
+  },
+  {
+    "system": "Canada CBSA ACI",
+    "type": "External",
+    "method": "eManifest API or broker",
+    "data_flow": "eHBL, RNS, release notifications",
+    "priority": "Medium"
+  },
+  {
+    "system": "Japan NACCS",
+    "type": "External",
+    "method": "Customs broker or direct",
+    "data_flow": "Air/sea export declarations",
+    "priority": "Medium"
+  },
+  {
+    "system": "China GACC",
+    "type": "External",
+    "method": "Broker or direct API",
+    "data_flow": "Customs declaration, CIQ inspection",
+    "priority": "Medium"
+  },
+  {
+    "system": "Maersk / MSC / CMA CGM",
+    "type": "External",
+    "method": "Carrier API or EDI",
+    "data_flow": "Booking, tracking, B/L draft",
+    "priority": "High"
+  },
+  {
+    "system": "DHL / FedEx / UPS",
+    "type": "External",
+    "method": "Carrier API",
+    "data_flow": "Booking, tracking, AWB, rates",
+    "priority": "High"
+  },
+  {
+    "system": "INTTRA / GT Nexus",
+    "type": "External",
+    "method": "Platform API",
+    "data_flow": "B/L validation, shipping instructions",
+    "priority": "Medium"
+  },
+  {
+    "system": "DocuSign / Adobe Sign",
+    "type": "External",
+    "method": "API integration",
+    "data_flow": "Digital signatures on documents",
+    "priority": "Medium"
+  },
+  {
+    "system": "Bank SWIFT / Bolero",
+    "type": "External",
+    "method": "SWIFT messages or blockchain",
+    "data_flow": "L/C terms, document presentation",
+    "priority": "High"
+  },
+  {
+    "system": "Dow Jones / LexisNexis",
+    "type": "External",
+    "method": "API or batch file",
+    "data_flow": "Sanctions, PEP, adverse media",
+    "priority": "Critical"
+  },
+  {
+    "system": "WCO HS Database",
+    "type": "External",
+    "method": "API or periodic download",
+    "data_flow": "HS nomenclature, explanatory notes",
+    "priority": "High"
+  },
+  {
+    "system": "National Tariff DBs",
+    "type": "External",
+    "method": "API or web scrape",
+    "data_flow": "Duty rates, quotas, rules",
+    "priority": "High"
+  },
+  {
+    "system": "EU TRACES",
+    "type": "External",
+    "method": "Portal API",
+    "data_flow": "EUDR due diligence statements",
+    "priority": "High"
+  },
+  {
+    "system": "EU CBAM Portal",
+    "type": "External",
+    "method": "Portal API",
+    "data_flow": "Carbon declarations, quarterly reports",
+    "priority": "High"
+  }
+]

@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "ERP integration setup (SAP / Oracle / NetSuite)",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "REST/SOAP APIs or IDoc"
+  },
+  {
+    "id": 2,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "WMS integration (Manhattan / Blue Yonder)",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Inventory, picking, weight/dim data"
+  },
+  {
+    "id": 3,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "Product master data cleanup",
+    "priority": "High",
+    "auto_level": "Manual",
+    "notes": "Consistent SKUs, descriptions, weights"
+  },
+  {
+    "id": 4,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "Document template library creation",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Invoice, packing list, SLI templates"
+  },
+  {
+    "id": 5,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "E-signature platform setup",
+    "priority": "Medium",
+    "auto_level": "System",
+    "notes": "DocuSign / Adobe Sign"
+  },
+  {
+    "id": 6,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "User access roles and permissions",
+    "priority": "Medium",
+    "auto_level": "Manual",
+    "notes": "Exporter, compliance, manager roles"
+  },
+  {
+    "id": 7,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "Quick win: Auto commercial invoice",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Auto-populate from ERP"
+  },
+  {
+    "id": 8,
+    "phase": "1. Foundation",
+    "category": "Foundation",
+    "task": "Quick win: Auto packing list",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Pull from WMS carton-level data"
+  },
+  {
+    "id": 9,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "HS code AI training on product catalog",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Upload specs, images, descriptions"
+  },
+  {
+    "id": 10,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "WCO Harmonized System database",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Nomenclature and explanatory notes"
+  },
+  {
+    "id": 11,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "National tariff integration (HTSUS/TARIC/UKGT)",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Duty rates, quotas, trade agreements"
+  },
+  {
+    "id": 12,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Duty and tax calculation engine",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Landed cost: VAT, excise, anti-dumping"
+  },
+  {
+    "id": 13,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Sanctions screening integration",
+    "priority": "Critical",
+    "auto_level": "Auto",
+    "notes": "OFAC, EU, UN, HMT, BIS, DPL"
+  },
+  {
+    "id": 14,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Watchlist aggregator setup",
+    "priority": "Critical",
+    "auto_level": "System",
+    "notes": "Dow Jones / LexisNexis / Refinitiv"
+  },
+  {
+    "id": 15,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Export control classification (EAR/ITAR/EU)",
+    "priority": "Critical",
+    "auto_level": "Auto",
+    "notes": "Map products to ECCN / ML categories"
+  },
+  {
+    "id": 16,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "End-use / end-user verification",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Military, nuclear, chemical end-users"
+  },
+  {
+    "id": 17,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Anti-bribery & AML screening",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "PEP, adverse media"
+  },
+  {
+    "id": 18,
+    "phase": "2. Intelligence",
+    "category": "Intelligence",
+    "task": "Trade agreement origin rules engine",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "USMCA, RCEP, EU FTAs"
+  },
+  {
+    "id": 19,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "US CBP ACE integration",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "AES filing, EEI, SED"
+  },
+  {
+    "id": 20,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "UK HMRC CDS / CHIEF",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Declarations and GVMS for NI"
+  },
+  {
+    "id": 21,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "EU ICS2 / NCTS",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Security declarations, transit"
+  },
+  {
+    "id": 22,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "Canada CBSA ACI / eManifest",
+    "priority": "Medium",
+    "auto_level": "System",
+    "notes": "eHBL and RNS"
+  },
+  {
+    "id": 23,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "Japan NACCS",
+    "priority": "Medium",
+    "auto_level": "System",
+    "notes": "Air and sea export declarations"
+  },
+  {
+    "id": 24,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "China GACC / CIQ",
+    "priority": "Medium",
+    "auto_level": "System",
+    "notes": "Customs declaration, inspection"
+  },
+  {
+    "id": 25,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "Customs broker API \u2014 remaining lanes",
+    "priority": "Medium",
+    "auto_level": "System",
+    "notes": "Partner with brokers per country"
+  },
+  {
+    "id": 26,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "Real-time customs status feedback",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Hold notifications, exam alerts"
+  },
+  {
+    "id": 27,
+    "phase": "3. Customs Connectivity",
+    "category": "Customs",
+    "task": "Exception handling workflow design",
+    "priority": "High",
+    "auto_level": "Manual",
+    "notes": "When customs rejects a filing"
+  },
+  {
+    "id": 28,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Certificate of Origin automation",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "REX for EU, chamber API for others"
+  },
+  {
+    "id": 29,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Shipper's Letter of Instruction (SLI)",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Routes to forwarder by lane"
+  },
+  {
+    "id": 30,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Bill of Lading / Airway Bill validation",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Auto-validate 32 data points"
+  },
+  {
+    "id": 31,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Dangerous Goods Declaration (DGD/IMDG)",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "UN number, class, packing group"
+  },
+  {
+    "id": 32,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Phytosanitary / Health certificate",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "National ag authority e-application"
+  },
+  {
+    "id": 33,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Pre-shipment inspection scheduling",
+    "priority": "Medium",
+    "auto_level": "External",
+    "notes": "SGS / BV / Intertek"
+  },
+  {
+    "id": 34,
+    "phase": "4. Document Automation",
+    "category": "Documents",
+    "task": "Insurance and cargo coverage",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Auto-calculate, issue or validate"
+  },
+  {
+    "id": 35,
+    "phase": "5. Trade Finance",
+    "category": "Trade Finance",
+    "task": "L/C OCR and term extraction",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Read SWIFT MT700 via OCR+NLP"
+  },
+  {
+    "id": 36,
+    "phase": "5. Trade Finance",
+    "category": "Trade Finance",
+    "task": "L/C document pack auto-generation",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Bill of exchange, beneficiary cert"
+  },
+  {
+    "id": 37,
+    "phase": "5. Trade Finance",
+    "category": "Trade Finance",
+    "task": "L/C discrepancy check engine",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Soft auto-corrected, hard flagged"
+  },
+  {
+    "id": 38,
+    "phase": "5. Trade Finance",
+    "category": "Trade Finance",
+    "task": "Bank presentation workflow",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "SWIFT / Bolero digital presentation"
+  },
+  {
+    "id": 39,
+    "phase": "5. Trade Finance",
+    "category": "Trade Finance",
+    "task": "Open account / documentary collection",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "D/P and D/A workflow"
+  },
+  {
+    "id": 40,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "Freight quote comparison engine",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Ocean, air, road ranked by cost/time"
+  },
+  {
+    "id": 41,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "Carrier API connections",
+    "priority": "High",
+    "auto_level": "System",
+    "notes": "Maersk, MSC, DHL, FedEx, UPS"
+  },
+  {
+    "id": 42,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "Freight forwarder integration",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Auto-assign by lane and product"
+  },
+  {
+    "id": 43,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "In-transit tracking aggregation",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Carrier + port + customs in one view"
+  },
+  {
+    "id": 44,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "Delay and exception alerting",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Transshipment, holds, weather"
+  },
+  {
+    "id": 45,
+    "phase": "6. Logistics & Tracking",
+    "category": "Logistics",
+    "task": "Import customs clearance tracking",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Share docs, track clearance"
+  },
+  {
+    "id": 46,
+    "phase": "7. ESG & Emerging Compliance",
+    "category": "ESG",
+    "task": "EU Deforestation Regulation (EUDR)",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Trace to plot, submit to TRACES"
+  },
+  {
+    "id": 47,
+    "phase": "7. ESG & Emerging Compliance",
+    "category": "ESG",
+    "task": "EU Carbon Border Adjustment (CBAM)",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Emissions calc, quarterly reporting"
+  },
+  {
+    "id": 48,
+    "phase": "7. ESG & Emerging Compliance",
+    "category": "ESG",
+    "task": "US UFLPA / EU CSDDD forced labor",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Supplier screening, chain-of-custody"
+  },
+  {
+    "id": 49,
+    "phase": "7. ESG & Emerging Compliance",
+    "category": "ESG",
+    "task": "Carbon footprint per shipment",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Mode, distance, weight-based CO2"
+  },
+  {
+    "id": 50,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Real-time shipment visibility dashboard",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "Where every doc and shipment sits"
+  },
+  {
+    "id": 51,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Landed cost forecasting engine",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Predict total cost before ship"
+  },
+  {
+    "id": 52,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Duty drawback tracking and filing",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Identify claims, track deadlines"
+  },
+  {
+    "id": 53,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Bonded warehouse reconciliation",
+    "priority": "Low",
+    "auto_level": "Auto",
+    "notes": "Monthly/quarterly statements"
+  },
+  {
+    "id": 54,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Export performance KPI dashboard",
+    "priority": "Medium",
+    "auto_level": "Auto",
+    "notes": "Shipments/FTE, hold rate, time-to-ship"
+  },
+  {
+    "id": 55,
+    "phase": "8. Analytics & Optimization",
+    "category": "Analytics",
+    "task": "Audit trail and document retention",
+    "priority": "High",
+    "auto_level": "Auto",
+    "notes": "5-7 year retention per customs"
+  }
+]

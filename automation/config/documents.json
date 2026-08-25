@@ -1,0 +1,110 @@
+[
+  {
+    "document": "Commercial Invoice",
+    "auto_pct": 1,
+    "data_source": "ERP order data",
+    "validation_rules": "Value matches order, currency correct, Incoterms stated",
+    "signature_req": "Yes",
+    "retention_yrs": 5,
+    "notes": "Auto-populates, digital signature"
+  },
+  {
+    "document": "Packing List",
+    "auto_pct": 1,
+    "data_source": "WMS carton data",
+    "validation_rules": "Weight/dims match carrier limits, total qty correct",
+    "signature_req": "No",
+    "retention_yrs": 5,
+    "notes": "Pulls from warehouse system"
+  },
+  {
+    "document": "Certificate of Origin",
+    "auto_pct": 0.9,
+    "data_source": "Product origin data",
+    "validation_rules": "Rule of origin compliance, preferential vs non-pref",
+    "signature_req": "Yes",
+    "retention_yrs": 5,
+    "notes": "REX for EU, chamber for others"
+  },
+  {
+    "document": "Export Customs Declaration",
+    "auto_pct": 0.95,
+    "data_source": "Product + order + customs",
+    "validation_rules": "HS code, value, procedure code, additional info",
+    "signature_req": "No",
+    "retention_yrs": 7,
+    "notes": "Direct filing via customs API"
+  },
+  {
+    "document": "Shipper's Letter of Instruction",
+    "auto_pct": 1,
+    "data_source": "Order + forwarder rules",
+    "validation_rules": "Consignee match, handling instructions complete",
+    "signature_req": "No",
+    "retention_yrs": 3,
+    "notes": "Routes to assigned forwarder"
+  },
+  {
+    "document": "Bill of Lading / AWB",
+    "auto_pct": 0.85,
+    "data_source": "Carrier draft + instructions",
+    "validation_rules": "32-point validation: consignee, cargo, voyage, seal",
+    "signature_req": "Yes",
+    "retention_yrs": 7,
+    "notes": "Telex release or original"
+  },
+  {
+    "document": "L/C Document Pack",
+    "auto_pct": 0.8,
+    "data_source": "L/C terms + order data",
+    "validation_rules": "46A/47A compliance, discrepancy check",
+    "signature_req": "Yes",
+    "retention_yrs": 7,
+    "notes": "Soft discrepancies auto-corrected"
+  },
+  {
+    "document": "Dangerous Goods Declaration",
+    "auto_pct": 0.95,
+    "data_source": "SDS + product specs",
+    "validation_rules": "UN number, class, packing group, IMDG code",
+    "signature_req": "Yes",
+    "retention_yrs": 7,
+    "notes": "Certifier sign-off required"
+  },
+  {
+    "document": "Phytosanitary Certificate",
+    "auto_pct": 0.6,
+    "data_source": "Product + destination rules",
+    "validation_rules": "Destination country requirements, inspection pass",
+    "signature_req": "Yes",
+    "retention_yrs": 5,
+    "notes": "Physical inspection often required"
+  },
+  {
+    "document": "Insurance Certificate",
+    "auto_pct": 0.9,
+    "data_source": "Order value + coverage rules",
+    "validation_rules": "Coverage value >= CIF + 10%, policy valid",
+    "signature_req": "No",
+    "retention_yrs": 5,
+    "notes": "Open cover or per-shipment policy"
+  },
+  {
+    "document": "Export License",
+    "auto_pct": 0.5,
+    "data_source": "Product class + destination",
+    "validation_rules": "License number, expiration, quantity limits",
+    "signature_req": "No",
+    "retention_yrs": 7,
+    "notes": "Only for controlled goods"
+  },
+  {
+    "document": "EUR.1 / Form A",
+    "auto_pct": 0.8,
+    "data_source": "Origin data + trade agreement",
+    "validation_rules": "Origin criteria met, direct transport rule",
+    "signature_req": "Yes",
+    "retention_yrs": 5,
+    "notes": "Preferential origin documents"
+  }
+]

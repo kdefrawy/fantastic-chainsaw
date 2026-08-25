@@ -1,0 +1,82 @@
+[
+  {
+    "phase": "1. Foundation",
+    "start_week": 1,
+    "end_week": 4,
+    "duration": 4,
+    "deliverables": "ERP/WMS integration, document templates, e-signature, quick wins",
+    "success_criteria": "Invoice and packing list auto-generated within 24h of order",
+    "dependencies": "ERP API access, WMS connectivity",
+    "risk": "ERP customization delays"
+  },
+  {
+    "phase": "2. Intelligence",
+    "start_week": 5,
+    "end_week": 10,
+    "duration": 6,
+    "deliverables": "HS code AI, tariff integration, sanctions screening, export control, duty engine",
+    "success_criteria": "95% HS code accuracy, <2s sanctions screening, zero false negatives",
+    "dependencies": "Product catalog data, watchlist license",
+    "risk": "AI training data insufficient"
+  },
+  {
+    "phase": "3. Customs Connectivity",
+    "start_week": 11,
+    "end_week": 18,
+    "duration": 8,
+    "deliverables": "Direct filing to top 5 destinations, broker APIs for rest, real-time status",
+    "success_criteria": "Customs declarations filed automatically for 80% of shipments",
+    "dependencies": "Customs API credentials, broker partnerships",
+    "risk": "Customs API changes or downtime"
+  },
+  {
+    "phase": "4. Document Automation",
+    "start_week": 19,
+    "end_week": 22,
+    "duration": 4,
+    "deliverables": "CoO, SLI, B/L validation, DGD, phytosanitary, insurance automation",
+    "success_criteria": "All standard documents generated without manual data entry",
+    "dependencies": "Chamber of commerce API, carrier APIs",
+    "risk": "Chamber API unavailable"
+  },
+  {
+    "phase": "5. Trade Finance",
+    "start_week": 23,
+    "end_week": 26,
+    "duration": 4,
+    "deliverables": "L/C OCR, document pack, discrepancy check, bank presentation",
+    "success_criteria": "L/C document discrepancy rate <2%",
+    "dependencies": "Bank SWIFT access, Bolero integration",
+    "risk": "Bank IT security review delays"
+  },
+  {
+    "phase": "6. Logistics & Tracking",
+    "start_week": 27,
+    "end_week": 30,
+    "duration": 4,
+    "deliverables": "Freight quotes, carrier booking, in-transit tracking, delay alerts",
+    "success_criteria": "Real-time tracking for 100% of active shipments",
+    "dependencies": "Carrier API contracts, TMS integration",
+    "risk": "Carrier API rate limits"
+  },
+  {
+    "phase": "7. ESG Compliance",
+    "start_week": 31,
+    "end_week": 34,
+    "duration": 4,
+    "deliverables": "EUDR, CBAM, UFLPA modules, carbon footprint calc",
+    "success_criteria": "ESG compliance docs auto-generated for regulated products",
+    "dependencies": "Supplier geolocation data, emissions data",
+    "risk": "Supplier data quality poor"
+  },
+  {
+    "phase": "8. Analytics & Go-Live",
+    "start_week": 35,
+    "end_week": 40,
+    "duration": 6,
+    "deliverables": "Dashboards, KPIs, audit trail, training, hypercare",
+    "success_criteria": "Full platform live with <5% manual exception rate",
+    "dependencies": "All prior phases complete",
+    "risk": "User adoption resistance"
+  }
+]
