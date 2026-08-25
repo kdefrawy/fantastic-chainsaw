@@ -1,172 +1,197 @@
-# Safety Data Sheet — Salt Tablets (Water Softener Salt)
+# Material Safety Data Sheet
+
+**MSDS No.** STB-001 Rev. 1
+**Emergency Phone No.** [Emergency Contact Number]
+
+---
+
+## SECTION 1 — PRODUCT NAME & MANUFACTURER INFORMATION
 
 | | |
 |---|---|
-| **Product** | Salt Tablets / Water Softener Salt Tablets |
-| **Chemical Name** | Sodium Chloride (compacted tablet form) |
-| **Formula** | NaCl |
-| **CAS No.** | 7647-14-5 |
-| **Grade** | Water softener grade — not for direct human consumption unless labeled food-grade |
-| **Revision Date** | 2026-08-25 |
+| **PRODUCT NAME** | Salt Tablets — Water Softener Salt |
+| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
+| **STREET ADDRESS** | [Street Address] |
+| **CITY / STATE / ZIP** | [City, State ZIP] |
 
 ---
 
-## Product Specifications
+## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| Property | Value |
-|---|---|
-| Appearance | White, compressed cylindrical or pillow-shaped tablets |
-| Odor | Odorless |
-| Molecular Weight | 58.44 g/mol |
-| Purity (NaCl) | 99.0–99.8% |
-| Specific Gravity | 2.16 g/cm³ (as NaCl) |
-| Tablet Weight | Typically 10–25 g per tablet |
-| Melting Point | 801 °C (as NaCl) |
-| Solubility in Water | 357 g/L at 20 °C (highly soluble) |
-| pH (saturated solution) | 6.7–7.3 (neutral) |
-| Flash Point | Non-combustible |
-| Dissolution Rate | Designed for controlled, slow dissolution in brine tanks |
-| Moisture Content | < 0.5% |
-| Insoluble Matter | < 0.2% |
+| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+|---|---|---|---|---|
+| Sodium Chloride, NaCl (CAS 7647-14-5) | 99.0–99.8 | NE | NE | |
+| Calcium Sulfate, CaSO₄ (CAS 7778-18-9) | < 0.5 | NE | NE | |
+| Magnesium Chloride, MgCl₂ (CAS 7786-30-3) | < 0.2 | NE | NE | |
+| Water / Moisture (CAS 7732-18-5) | < 0.5 | NE | NE | |
+| Insoluble matter | < 0.2 | NE | NE | |
+| Non-hazardous ingredients* | Balance | NE | NE | |
+
+*Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
+
+Produced from high-purity evaporated or vacuum salt. Generally does not contain anti-caking agents. **Not for direct human consumption unless specifically labeled food-grade.**
 
 ---
 
-## Composition
-
-| Component | CAS No. | % |
-|---|---|---|
-| Sodium Chloride (NaCl) | 7647-14-5 | 99.0–99.8 |
-| Calcium Sulfate (CaSO₄) | 7778-18-9 | < 0.5 |
-| Magnesium Chloride (MgCl₂) | 7786-30-3 | < 0.2 |
-| Water / Moisture | 7732-18-5 | < 0.5 |
-| Insoluble Matter | — | < 0.2 |
-
-**Note:** Produced from high-purity evaporated or vacuum salt. Generally does not contain anti-caking agents.
-
----
-
-## Uses and Applications
-
-- Water softener regeneration (ion-exchange resin systems)
-- Brine production for water treatment
-- Industrial water conditioning
-- Dishwasher salt (where specified)
-- Swimming pool salt chlorination systems
-
-**NOT for:** Direct human consumption (unless specifically certified food-grade); not for deicing.
-
----
-
-## Hazard Summary
-
-### What IS Dangerous
-
-| Hazard | Detail |
-|---|---|
-| **Eye Irritation** | Contact with salt dust or brine causes stinging, tearing, and redness. Most common injury during handling. |
-| **Skin Dryness** | Extended contact with dry salt or brine causes skin dryness, cracking, and may worsen existing skin conditions. |
-| **Corrosion to Metals** | Brine solution is corrosive to carbon steel, iron, and aluminum. Will corrode metal tanks, pipes, and fittings not designed for salt service. |
-| **Ingestion (large amounts)** | Excessive ingestion causes nausea, vomiting, diarrhea, and risk of hypernatremia (elevated blood sodium). |
-| **Ergonomic / Manual Handling** | Salt tablet bags are heavy (typically 10–25 kg). Improper lifting causes back injury. |
-| **Slip Hazard** | Wet dissolved tablets on floors are slippery. |
-| **Environmental (excess discharge)** | Large quantities of brine discharged to freshwater systems can harm aquatic life and increase salinity. |
-
-### What is NOT Dangerous
-
-| Property | Detail |
-|---|---|
-| **Fire / Explosion** | Non-combustible. No fire or explosion risk. |
-| **Acute Toxicity** | Low acute toxicity (oral LD₅₀ 3,000 mg/kg rat). Incidental contact is not harmful. |
-| **Inhalation** | Minimal dust generated from tablets (unlike loose salt). Dust is a nuisance irritant only. |
-| **Carcinogenicity** | Not classified as carcinogenic by IARC, NTP, or OSHA. |
-| **Sensitization** | Not a skin or respiratory sensitizer. |
-| **Chemical Stability** | Stable under all normal conditions. |
-| **NORM / Radioactivity** | None. |
-| **Chronic Toxicity (occupational)** | No chronic occupational health effects at normal handling levels. |
-
----
-
-## Exposure Limits
-
-| Substance | Limit | Authority |
-|---|---|---|
-| Nuisance dust (PNOR) | 10 mg/m³ total; 5 mg/m³ respirable | OSHA PEL |
-
-No specific OEL established for sodium chloride. Salt tablets generate very little airborne dust.
-
----
-
-## Required Protective Equipment
-
-| Equipment | When Required |
-|---|---|
-| Safety glasses | All handling operations |
-| Work gloves (waterproof for brine) | Prolonged handling or brine contact |
-| Dust mask | Only if crushing/breaking tablets in enclosed areas |
-| Standard work clothing | Normal operations |
-| Back support / mechanical lifting | Heavy bag handling |
-
----
-
-## First Aid
-
-| Exposure | Action |
-|---|---|
-| **Inhaled** | Move to fresh air. Symptoms (if any) are self-limiting. |
-| **Eyes** | Flush with clean water for 15 minutes. Remove contact lenses. Seek medical help if irritation persists. |
-| **Skin** | Rinse with water. Apply moisturizer for dryness. |
-| **Swallowed** | Rinse mouth. Drink water. Seek medical attention if large quantity ingested or if symptoms of hypernatremia develop (confusion, seizure). |
-
----
-
-## Stability and Incompatibility
+## SECTION 3 — HAZARDS IDENTIFICATION
 
 | | |
 |---|---|
-| **Stable** | Yes — under dry conditions |
-| **Avoid** | Prolonged moisture exposure (tablets dissolve and cake) |
-| **Incompatible** | Strong oxidizers, strong acids (releases HCl gas), reactive metals |
-| **Decomposition** | HCl fumes and sodium oxide when heated to decomposition |
-| **Polymerization** | Will not occur |
+| **PRIMARY ROUTES OF ENTRY** | ☐ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☒ Ingestion |
+| **EMERGENCY OVERVIEW** | White, compressed cylindrical or pillow-shaped tablets. Odorless. Non-combustible. Highly soluble in water. Designed for controlled, slow dissolution in water softener brine tanks. Brine solution is corrosive to carbon steel and iron. Due to tablet form, minimal dust generation under normal handling. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Causes stinging, tearing, redness on contact with salt dust or brine. *Skin Contact:* Extended contact with dry salt or brine causes dryness, cracking; may worsen existing skin conditions. *Inhalation:* Minimal dust from tablet form. Dust from broken tablets is a nuisance irritant only. *Ingestion:* Large ingestion causes nausea, vomiting, diarrhea, and risk of hypernatremia (elevated blood sodium). *Chronic Hazards:* None known for occupational exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. *Physical Hazards:* Brine is corrosive to metals not rated for salt service. Wet dissolved tablets on floors are a slip hazard. Bags are heavy (10–25 kg) — risk of back injury from improper lifting. |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing skin conditions. Open wounds. Pre-existing kidney or cardiovascular conditions (if ingested in quantity). |
 
 ---
 
-## Storage and Handling
+## SECTION 4 — FIRST AID MEASURES
 
-- Store in dry, covered areas protected from rain and humidity
-- Keep in original sealed packaging until use
-- Use corrosion-resistant containers — not bare steel
-- Keep away from metal equipment that is not salt-rated
-- Tablets are heavy — use proper lifting techniques or mechanical handling
-- Store above ground level to avoid moisture wicking
-- First-in, first-out rotation to prevent caking
-
----
-
-## Transport
-
-Not regulated as dangerous goods under DOT, IATA, IMDG, or ADR/RID.
-
----
-
-## Disposal
-
-Dispose per local regulations. Not classified as hazardous waste. Spent brine may be discharged to sanitary sewer where local chloride limits permit. Check local discharge requirements.
-
----
-
-## Regulatory Status
-
-| Regulation | Status |
+| | |
 |---|---|
-| OSHA HCS | Not classified as hazardous |
-| TSCA Inventory | Listed |
-| REACH | Registered (Annex V exemption) |
-| CERCLA/SARA | Not listed |
-| EU CLP | Not classified as hazardous |
-| FDA | Not food-grade unless specifically certified |
-| NSF/ANSI 60 | Required for tablets used in drinking water treatment systems |
+| **SKIN CONTACT** | Rinse with water. Wash with soap and water if prolonged contact. Apply moisturizer for dry/cracked skin. |
+| **EYE CONTACT** | Immediately flush eyes with plenty of water for at least 15 minutes. Remove contact lenses if easy to do. Seek medical attention if irritation persists. |
+| **INHALATION** | Move to fresh air. Symptoms (if any) are self-limiting. Not normally a concern due to tablet form. |
+| **INGESTION** | Rinse mouth. Drink water. DO NOT INDUCE VOMITING. Seek medical attention if large quantity ingested or if symptoms of hypernatremia develop (confusion, seizure, lethargy). |
 
 ---
 
-**Prepared:** 2026-08-25 | **Disclaimer:** This SDS provides guidance for safe handling and use. Data is believed reliable but no warranty is expressed or implied. Users are responsible for regulatory compliance. This product is intended for water softener use and is not for human consumption unless specifically labeled food-grade.
+## SECTION 5 — FIRE FIGHTING MEASURES
+
+| | |
+|---|---|
+| **FLASH POINT** | Non-combustible |
+| **FLAMMABLE LIMITS** | Not applicable |
+| **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | No special measures required beyond standard firefighting equipment. |
+| **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. |
+
+---
+
+## SECTION 6 — ACCIDENTAL RELEASE MEASURES
+
+| | |
+|---|---|
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (gloves, eye protection). Sweep or shovel spilled tablets. Collect for reuse or disposal. Caution: broken/wet tablets create a slip hazard. Prevent large quantities of dissolved salt from entering waterways and storm drains. Wash residual with water if permitted by local regulations. |
+
+---
+
+## SECTION 7 — HANDLING AND STORAGE
+
+| | |
+|---|---|
+| **HANDLING** | Avoid prolonged skin and eye contact. Wash hands after handling. Use proper lifting techniques or mechanical handling for heavy bags. Avoid dropping or crushing tablets to minimize dust. |
+| **STORAGE** | Store in dry, covered areas protected from rain and humidity. Keep in original sealed packaging until use. Use corrosion-resistant containers — not bare steel. Store away from metals not rated for salt service. Store above ground level to avoid moisture wicking. First-in, first-out rotation to prevent caking. |
+
+---
+
+## SECTION 8 — EXPOSURE CONTROLS / PERSONAL PROTECTION
+
+| | |
+|---|---|
+| **RESPIRATORY PROTECTION** | Not normally required. Dust mask if crushing/breaking tablets in enclosed areas. |
+| **VENTILATION** | General ventilation adequate. Local exhaust only if tablets are being ground/crushed. |
+| **PROTECTIVE GLOVES** | Work gloves for handling. Waterproof gloves when handling brine. |
+| **EYE PROTECTION** | Safety glasses. |
+| **OTHER PROTECTIVE CLOTHING** | Standard work clothing. Back support belt for heavy lifting. |
+
+---
+
+## SECTION 9 — PHYSICAL AND CHEMICAL PROPERTIES
+
+| | |
+|---|---|
+| **APPEARANCE** | White, compressed cylindrical or pillow-shaped tablets |
+| **ODOR** | Odorless |
+| **MOLECULAR WEIGHT** | 58.44 g/mol |
+| **BOILING POINT** | 1,413 °C (2,575 °F) — as NaCl |
+| **MELTING POINT** | 801 °C (1,474 °F) — as NaCl |
+| **SPECIFIC GRAVITY** | 2.16 (as NaCl) |
+| **TABLET WEIGHT** | Typically 10–25 g per tablet |
+| **VAPOR PRESSURE** | Negligible |
+| **SOLUBILITY IN WATER** | 357 g/L at 20 °C (highly soluble) |
+| **pH (SATURATED SOLUTION)** | 6.7–7.3 (neutral) |
+| **PURITY (NaCl)** | 99.0–99.8% |
+| **MOISTURE CONTENT** | < 0.5% |
+| **DISSOLUTION RATE** | Designed for controlled, slow dissolution in brine tanks |
+| **% VOLATILE** | None |
+
+---
+
+## SECTION 10 — STABILITY AND REACTIVITY
+
+| | |
+|---|---|
+| **STABILITY** | Stable under dry conditions. |
+| **CONDITIONS TO AVOID** | Prolonged moisture exposure (tablets dissolve and cake). |
+| **INCOMPATIBILITY (MATERIALS TO AVOID)** | Strong oxidizers. Strong acids (releases HCl gas). Reactive metals. Carbon steel, iron, aluminum (corrosion from brine). |
+| **HAZARDOUS DECOMPOSITION OR BYPRODUCTS** | Hydrochloric acid (HCl) fumes and sodium oxide when heated to decomposition. |
+| **HAZARDOUS POLYMERIZATION** | Will not occur. |
+
+---
+
+## SECTION 11 — TOXICOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ACUTE TOXICITY** | Oral LD₅₀ (rat): 3,000 mg/kg. Incidental contact is not harmful. |
+| **CHRONIC TOXICITY** | Chronic excessive ingestion may contribute to hypertension and cardiovascular disease. Chronic skin contact may cause dryness and dermatitis. |
+| **CARCINOGENICITY** | Not classified as carcinogenic by IARC, NTP, or OSHA. |
+| **IRRITATION** | Skin: mild on prolonged contact. Eye: moderate — causes stinging and tearing. |
+| **SENSITIZATION** | Not a sensitizer. |
+
+---
+
+## SECTION 12 — ECOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ECOTOXICITY** | LC₅₀ (freshwater fish, 96 h): 5,600–12,946 mg/L. EC₅₀ (Daphnia magna, 48 h): 1,000–7,000 mg/L. |
+| **PERSISTENCE / DEGRADABILITY** | Inorganic salt. Dissociates into Na⁺ and Cl⁻. Does not biodegrade but dissipates through dilution. |
+| **BIOACCUMULATION** | Does not bioaccumulate. |
+| **MOBILITY** | Highly mobile when dissolved. |
+| **ENVIRONMENTAL NOTES** | Excessive brine discharge can affect freshwater ecosystems and soil salinity. |
+
+---
+
+## SECTION 13 — DISPOSAL CONSIDERATIONS
+
+| | |
+|---|---|
+| **WASTE DISPOSAL METHOD** | Dispose per local regulations. Not hazardous waste. Spent brine may be discharged to sanitary sewer where local chloride limits permit. Check local discharge requirements. |
+
+---
+
+## SECTION 14 — TRANSPORT INFORMATION
+
+| | |
+|---|---|
+| **DOT (US)** | Not regulated as dangerous goods |
+| **IATA** | Not regulated |
+| **IMDG** | Not regulated |
+| **ADR/RID** | Not regulated |
+
+---
+
+## SECTION 15 — REGULATORY INFORMATION
+
+| | |
+|---|---|
+| **OSHA** | Not classified as hazardous under HCS 2012 |
+| **TSCA** | Listed on the TSCA Inventory |
+| **REACH** | Registered (Annex V exemption) |
+| **CERCLA / SARA** | Not listed |
+| **EU CLP** | Not classified as hazardous |
+| **FDA** | Not food-grade unless specifically certified |
+| **NSF/ANSI 60** | Required for tablets used in drinking water treatment systems |
+
+---
+
+## SECTION 16 — OTHER INFORMATION
+
+| | |
+|---|---|
+| **PREPARED BY** | [EHS Department / Company Name] |
+| **DATE OF PREPARATION** | 2026-08-25 |
+| **SUPERSEDES** | New document |
+
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. No warranty, express or implied, is made. The user is responsible for compliance with all applicable regulations. This product is intended for water softener use and is not for human consumption unless specifically labeled food-grade.

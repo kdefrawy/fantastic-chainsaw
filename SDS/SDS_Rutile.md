@@ -1,165 +1,195 @@
-# Safety Data Sheet — Rutile (Natural Titanium Dioxide)
+# Material Safety Data Sheet
+
+**MSDS No.** RTL-001 Rev. 1
+**Emergency Phone No.** [Emergency Contact Number]
+
+---
+
+## SECTION 1 — PRODUCT NAME & MANUFACTURER INFORMATION
 
 | | |
 |---|---|
-| **Product** | Rutile Sand |
-| **Chemical Name** | Titanium Dioxide (rutile crystal form) |
-| **Formula** | TiO₂ |
-| **CAS No.** | 13463-67-7 |
-| **Revision Date** | 2026-08-25 |
+| **PRODUCT NAME** | Rutile Sand — Natural Titanium Dioxide |
+| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
+| **STREET ADDRESS** | [Street Address] |
+| **CITY / STATE / ZIP** | [City, State ZIP] |
 
 ---
 
-## Product Specifications
+## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| Property | Value |
-|---|---|
-| Appearance | Dark reddish-brown to black granular sand / powder |
-| Odor | Odorless |
-| Molecular Weight | 79.87 g/mol |
-| Specific Gravity | 4.23–4.25 g/cm³ |
-| Bulk Density | 2,200–2,600 kg/m³ |
-| Melting Point | 1,843 °C |
-| Boiling Point | 2,972 °C |
-| Hardness (Mohs) | 6–6.5 |
-| Refractive Index | 2.61–2.90 |
-| Solubility in Water | Insoluble |
-| pH | N/A (insoluble solid) |
-| Flash Point | Non-combustible |
-| Crystal System | Tetragonal |
+| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+|---|---|---|---|---|
+| Titanium Dioxide, TiO₂ — rutile (CAS 13463-67-7) | 92–98 | 10 | 15 | mg/m³ |
+| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | < 3 | 5 | 10 | mg/m³ |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 2 | NE | NE | |
+| Zirconium Oxide, ZrO₂ (CAS 1314-23-4) | < 2 | NE | NE | |
+| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | < 0.5 | 0.5 | 0.5 | mg/m³ (as Cr) |
+| Vanadium Pentoxide, V₂O₅ (CAS 1314-62-1) | < 0.5 | 0.05 | 0.05 | mg/m³ (as V₂O₅) |
+| Non-hazardous ingredients* | Balance | NE | NE | |
+
+*Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
 ---
 
-## Composition
-
-| Component | CAS No. | % |
-|---|---|---|
-| Titanium Dioxide (TiO₂) — rutile | 13463-67-7 | 92–98 |
-| Iron Oxide (Fe₂O₃) | 1309-37-1 | < 3 |
-| Silicon Dioxide (SiO₂) | 7631-86-9 | < 2 |
-| Zirconium Oxide (ZrO₂) | 1314-23-4 | < 2 |
-| Chromium Oxide (Cr₂O₃) | 1308-38-9 | < 0.5 |
-| Vanadium Pentoxide (V₂O₅) | 1314-62-1 | < 0.5 |
-
----
-
-## Uses and Applications
-
-- Titanium metal production feedstock
-- Titanium dioxide (TiO₂) pigment manufacturing
-- Welding electrode coatings
-- Ceramic and glass additive
-- Refractory material
-- UV-blocking agent in specialty applications
-
----
-
-## Hazard Summary
-
-### What IS Dangerous
-
-| Hazard | Detail |
-|---|---|
-| **Dust Inhalation — Cancer Risk** | IARC classifies titanium dioxide as **Group 2B (possibly carcinogenic to humans)** based on inhalation studies in rats at high dust concentrations. Under EU CLP (ATP 14), TiO₂ powder containing ≥ 1% particles with aerodynamic diameter ≤ 10 µm is classified as **Carc. 2 — Suspected of causing cancer by inhalation**. |
-| **Dust Inhalation — Lung Effects** | Prolonged inhalation of respirable dust may cause pulmonary inflammation and lung overload effects. |
-| **Eye Irritation** | Dust causes mechanical irritation to eyes. |
-| **Vanadium Content (trace)** | Trace vanadium pentoxide (V₂O₅) is toxic by inhalation. Levels in natural rutile are low but may require monitoring. |
-
-### What is NOT Dangerous
-
-| Property | Detail |
-|---|---|
-| **Fire / Explosion** | Non-combustible. No fire or explosion risk. |
-| **Skin Contact** | Not toxic or irritating through skin contact. |
-| **Ingestion** | Practically non-toxic orally (LD₅₀ > 10,000 mg/kg rat). |
-| **Water Reactivity** | Insoluble and inert in water. |
-| **Chemical Stability** | Stable under all normal conditions. |
-| **Environmental** | Not classified as environmentally hazardous. Naturally occurring mineral. Does not bioaccumulate. |
-| **Sensitization** | Not a skin or respiratory sensitizer. |
-| **Reproductive Toxicity** | No evidence of reproductive or developmental effects. |
-| **Oral / Dermal Cancer Risk** | The cancer classification applies only to inhalation exposure, not oral or dermal routes. |
-
----
-
-## Exposure Limits
-
-| Substance | Limit | Authority |
-|---|---|---|
-| Titanium dioxide (total dust) | 15 mg/m³ TWA | OSHA PEL |
-| Titanium dioxide | 10 mg/m³ TWA | ACGIH TLV |
-| Nuisance dust (PNOR) | 10 mg/m³ total; 5 mg/m³ respirable | OSHA PEL |
-
----
-
-## Required Protective Equipment
-
-| Equipment | When Required |
-|---|---|
-| Respirator (N95 / P2 minimum) | Whenever airborne dust exceeds OEL. P3 recommended for EU Carc. 2 compliance. |
-| Safety glasses / goggles | All handling operations |
-| Work gloves | All handling operations |
-| Coveralls | Dusty processing environments |
-| Local exhaust ventilation / enclosed systems | Crushing, grinding, milling, and transfer operations |
-
----
-
-## First Aid
-
-| Exposure | Action |
-|---|---|
-| **Inhaled** | Move to fresh air immediately. Give oxygen if breathing is difficult. Seek medical attention. |
-| **Eyes** | Flush with water for 15 minutes. Remove contact lenses. Get medical help if irritation continues. |
-| **Skin** | Wash with soap and water. |
-| **Swallowed** | Rinse mouth. Do not induce vomiting. Seek medical attention if large amount ingested. |
-
----
-
-## Stability and Incompatibility
+## SECTION 3 — HAZARDS IDENTIFICATION
 
 | | |
 |---|---|
-| **Stable** | Yes — under all normal conditions |
-| **Avoid** | Strong reducing conditions at high temperature |
-| **Incompatible** | Strong acids (slow dissolution), molten metals, strong reducing agents |
-| **Decomposition** | Titanium sub-oxides under extreme reducing conditions at very high temperatures |
-| **Polymerization** | Will not occur |
+| **PRIMARY ROUTES OF ENTRY** | ☒ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☐ Ingestion |
+| **EMERGENCY OVERVIEW** | Dark reddish-brown to black granular sand or powder. Odorless. Non-combustible. Prolonged inhalation of respirable dust may cause lung effects. IARC has classified titanium dioxide as Group 2B (possibly carcinogenic to humans) by inhalation. EU CLP classifies TiO₂ powder as Carc. 2 (H351, inhalation) when ≥ 1% of particles have aerodynamic diameter ≤ 10 µm. Insoluble in water. Stable under normal conditions. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness. *Skin Contact:* Not irritating. No systemic effects. *Inhalation:* Dust irritates respiratory tract. Prolonged or repeated inhalation at high concentrations may cause pulmonary inflammation and lung overload effects. *Ingestion:* Practically non-toxic (LD₅₀ > 10,000 mg/kg rat). *Chronic Hazards:* IARC Group 2B — possibly carcinogenic to humans by inhalation (based on high-dose rat studies). EU CLP: Carc. 2 (H351, inhalation). Not classified as carcinogenic by NTP or OSHA. Trace vanadium pentoxide (V₂O₅) is toxic — levels in natural rutile are low but may require monitoring. *Physical Hazards:* None. |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing respiratory conditions (asthma, bronchitis, emphysema). |
 
 ---
 
-## Storage and Handling
+## SECTION 4 — FIRST AID MEASURES
 
-- Store in dry, well-ventilated areas in sealed containers
-- Minimize dust generation — use enclosed transfer systems where possible
-- Use wet methods or HEPA vacuum for cleanup
-- Ensure adequate respiratory protection given Carc. 2 classification (EU)
-- No special temperature requirements
-
----
-
-## Transport
-
-Not regulated as dangerous goods under DOT, IATA, IMDG, or ADR/RID.
-
----
-
-## Disposal
-
-Dispose per local regulations. Not classified as hazardous waste under US RCRA. In the EU, may require handling as waste containing a suspected carcinogen if dust form exceeds classification threshold. Recycling preferred.
-
----
-
-## Regulatory Status
-
-| Regulation | Status |
+| | |
 |---|---|
-| OSHA HCS (US) | Not classified as carcinogen (TiO₂ PEL applies) |
-| EU CLP (ATP 14) | **Carc. 2 (H351, inhalation)** — for powder with ≥ 1% particles ≤ 10 µm |
-| IARC | **Group 2B** — possibly carcinogenic to humans |
-| TSCA Inventory | Listed |
-| REACH | Registered |
-| CERCLA/SARA | Not listed |
-| NTP | Not listed |
+| **SKIN CONTACT** | Wash with soap and water. Not irritating to skin. |
+| **EYE CONTACT** | Immediately flush eyes with plenty of water for at least 15 minutes. Remove contact lenses if easy to do. Seek medical attention if irritation persists. |
+| **INHALATION** | Remove to fresh air immediately. If not breathing, give artificial respiration. If breathing is difficult, give oxygen. Seek medical attention. |
+| **INGESTION** | Rinse mouth with water. Do not induce vomiting. Practically non-toxic (LD₅₀ > 10,000 mg/kg rat). Seek medical attention only if large amount ingested. |
 
 ---
 
-**Prepared:** 2026-08-25 | **Disclaimer:** This SDS provides guidance for safe handling and use. Data is believed reliable but no warranty is expressed or implied. Users are responsible for regulatory compliance.
+## SECTION 5 — FIRE FIGHTING MEASURES
+
+| | |
+|---|---|
+| **FLASH POINT** | Non-combustible |
+| **FLAMMABLE LIMITS** | Not applicable |
+| **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | Wear SCBA and full protective gear in enclosed areas. |
+| **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. Rutile is non-flammable and non-explosive. |
+
+---
+
+## SECTION 6 — ACCIDENTAL RELEASE MEASURES
+
+| | |
+|---|---|
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (respiratory protection, goggles, gloves). Avoid generating airborne dust. Carefully sweep or vacuum using wet methods or HEPA-filtered vacuum. Collect in suitable containers. Prevent entry into drains and waterways. |
+
+---
+
+## SECTION 7 — HANDLING AND STORAGE
+
+| | |
+|---|---|
+| **HANDLING** | Avoid generating and inhaling dust. Use adequate ventilation or enclosed transfer systems. Wear appropriate PPE — note Carc. 2 classification (EU) requiring enhanced respiratory protection. Practice good industrial hygiene. |
+| **STORAGE** | Store in dry, well-ventilated areas in sealed containers. No special temperature requirements. |
+
+---
+
+## SECTION 8 — EXPOSURE CONTROLS / PERSONAL PROTECTION
+
+| | |
+|---|---|
+| **RESPIRATORY PROTECTION** | NIOSH-approved respirator: N95 minimum (US). P2 or P3 recommended for EU compliance with Carc. 2 classification. |
+| **VENTILATION** | Local exhaust ventilation and enclosed systems to minimize dust generation. Maintain concentrations below OELs. |
+| **PROTECTIVE GLOVES** | Work gloves. |
+| **EYE PROTECTION** | Safety glasses with side shields. Dust-tight goggles in high-dust environments. |
+| **OTHER PROTECTIVE CLOTHING** | Standard work clothing. Coveralls in dusty operations. |
+
+---
+
+## SECTION 9 — PHYSICAL AND CHEMICAL PROPERTIES
+
+| | |
+|---|---|
+| **APPEARANCE** | Dark reddish-brown to black granular sand or powder |
+| **ODOR** | Odorless |
+| **MOLECULAR WEIGHT** | 79.87 g/mol |
+| **BOILING POINT** | 2,972 °C (5,382 °F) |
+| **MELTING POINT** | 1,843 °C (3,349 °F) |
+| **SPECIFIC GRAVITY** | 4.23–4.25 |
+| **BULK DENSITY** | 2,200–2,600 kg/m³ |
+| **VAPOR PRESSURE** | Not applicable |
+| **SOLUBILITY IN WATER** | Insoluble |
+| **pH** | Not applicable (insoluble solid) |
+| **HARDNESS (MOHS)** | 6–6.5 |
+| **REFRACTIVE INDEX** | 2.61–2.90 |
+| **% VOLATILE** | None |
+
+---
+
+## SECTION 10 — STABILITY AND REACTIVITY
+
+| | |
+|---|---|
+| **STABILITY** | Stable under normal conditions of use and storage. |
+| **CONDITIONS TO AVOID** | Strong reducing conditions at high temperature. |
+| **INCOMPATIBILITY (MATERIALS TO AVOID)** | Strong acids (slowly dissolves). Molten metals. Strong reducing agents. |
+| **HAZARDOUS DECOMPOSITION OR BYPRODUCTS** | Titanium sub-oxides under extreme reducing conditions at very high temperatures. |
+| **HAZARDOUS POLYMERIZATION** | Will not occur. |
+
+---
+
+## SECTION 11 — TOXICOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ACUTE TOXICITY** | Oral LD₅₀ (rat): > 10,000 mg/kg — practically non-toxic. Inhalation LC₅₀ (rat): > 6.82 mg/L (4 h). |
+| **CHRONIC TOXICITY** | Prolonged inhalation may cause pulmonary inflammation and lung overload. |
+| **CARCINOGENICITY** | IARC: Group 2B (possibly carcinogenic — inhalation). EU CLP: Carc. 2 (H351, inhalation) for powder ≥ 1% particles ≤ 10 µm. NTP: Not listed. OSHA: Not listed. Cancer risk applies to inhalation route only — not oral or dermal. |
+| **IRRITATION** | Skin: not irritating. Eye: mechanical irritation from dust. |
+| **SENSITIZATION** | Not a sensitizer. |
+| **REPRODUCTIVE TOXICITY** | No evidence of reproductive or developmental effects. |
+
+---
+
+## SECTION 12 — ECOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ECOTOXICITY** | Low. Insoluble in water. Naturally occurring mineral. |
+| **PERSISTENCE / DEGRADABILITY** | Inorganic. Does not biodegrade. |
+| **BIOACCUMULATION** | Not expected. |
+| **MOBILITY** | Low. Settles as sediment. |
+
+---
+
+## SECTION 13 — DISPOSAL CONSIDERATIONS
+
+| | |
+|---|---|
+| **WASTE DISPOSAL METHOD** | Dispose per local regulations. Not hazardous waste under US RCRA. In the EU, may require handling as waste containing a suspected carcinogen if dust exceeds classification threshold. Recycling preferred. |
+
+---
+
+## SECTION 14 — TRANSPORT INFORMATION
+
+| | |
+|---|---|
+| **DOT (US)** | Not regulated as dangerous goods |
+| **IATA** | Not regulated |
+| **IMDG** | Not regulated |
+| **ADR/RID** | Not regulated |
+
+---
+
+## SECTION 15 — REGULATORY INFORMATION
+
+| | |
+|---|---|
+| **OSHA (US)** | Not classified as carcinogen. TiO₂ PEL applies. |
+| **EU CLP (ATP 14)** | Carc. 2 (H351, inhalation) for powder ≥ 1% particles ≤ 10 µm |
+| **IARC** | Group 2B — possibly carcinogenic to humans |
+| **NTP** | Not listed |
+| **TSCA** | Listed on the TSCA Inventory |
+| **REACH** | Registered substance |
+| **CERCLA / SARA** | Not listed |
+
+---
+
+## SECTION 16 — OTHER INFORMATION
+
+| | |
+|---|---|
+| **PREPARED BY** | [EHS Department / Company Name] |
+| **DATE OF PREPARATION** | 2026-08-25 |
+| **SUPERSEDES** | New document |
+
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. No warranty, express or implied, is made. The user is responsible for compliance with all applicable regulations.

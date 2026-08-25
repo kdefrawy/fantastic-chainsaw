@@ -1,164 +1,195 @@
-# Safety Data Sheet — Zircon (Zirconium Silicate)
+# Material Safety Data Sheet
+
+**MSDS No.** ZRC-001 Rev. 1
+**Emergency Phone No.** [Emergency Contact Number]
+
+---
+
+## SECTION 1 — PRODUCT NAME & MANUFACTURER INFORMATION
 
 | | |
 |---|---|
-| **Product** | Zircon Sand |
-| **Chemical Name** | Zirconium Silicate |
-| **Formula** | ZrSiO₄ |
-| **CAS No.** | 14940-68-2 |
-| **Revision Date** | 2026-08-25 |
+| **PRODUCT NAME** | Zircon Sand — Zirconium Silicate |
+| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
+| **STREET ADDRESS** | [Street Address] |
+| **CITY / STATE / ZIP** | [City, State ZIP] |
 
 ---
 
-## Product Specifications
+## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| Property | Value |
-|---|---|
-| Appearance | White to brown granular sand / fine powder |
-| Odor | Odorless |
-| Molecular Weight | 183.31 g/mol |
-| Specific Gravity | 4.56–4.70 g/cm³ |
-| Bulk Density | ~2,700 kg/m³ |
-| Melting Point | 2,550 °C |
-| Hardness (Mohs) | 7.5 |
-| Refractive Index | 1.92–1.96 |
-| Solubility in Water | Insoluble |
-| pH | N/A (insoluble solid) |
-| Flash Point | Non-combustible |
-| Crystal System | Tetragonal |
-| Radioactivity (NORM) | Trace U and Th series, typically < 0.5% |
+| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+|---|---|---|---|---|
+| Zirconium Silicate, ZrSiO₄ (CAS 14940-68-2) | 95–67 | 5 | 5 | mg/m³ (as Zr) |
+| Hafnium Oxide, HfO₂ (CAS 12055-23-1) | < 2 | NE | NE | |
+| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | < 2 | 10 | 15 | mg/m³ |
+| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | < 1 | 5 | 10 | mg/m³ |
+| Silicon Dioxide, SiO₂ — bound in lattice (CAS 7631-86-9) | < 5 | NE | NE | |
+| NORM (U, Th decay series) | < 0.5 | NE | NE | |
+| Non-hazardous ingredients* | Balance | NE | NE | |
+
+*Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
 ---
 
-## Composition
-
-| Component | CAS No. | % |
-|---|---|---|
-| Zirconium Silicate (ZrSiO₄) | 14940-68-2 | 95–67 |
-| Hafnium Oxide (HfO₂) | 12055-23-1 | < 2 |
-| Titanium Dioxide (TiO₂) | 13463-67-7 | < 2 |
-| Iron Oxide (Fe₂O₃) | 1309-37-1 | < 1 |
-| Silicon Dioxide (SiO₂) — bound in lattice | 7631-86-9 | < 5 |
-| NORM (U, Th series) | — | Trace |
-
----
-
-## Uses and Applications
-
-- Foundry molds and cores (precision casting)
-- Refractory bricks and linings
-- Ceramic glazes, tiles, and opacifiers
-- Abrasive and sandblasting media
-- Titanium and zirconium metal extraction feedstock
-- Welding rod coatings
-
----
-
-## Hazard Summary
-
-### What IS Dangerous
-
-| Hazard | Detail |
-|---|---|
-| **Dust Inhalation** | Prolonged inhalation of fine respirable dust may cause lung damage (pneumoconiosis / zirconium lung). This is the primary health risk. |
-| **NORM Radiation** | Contains naturally occurring radioactive materials (uranium and thorium decay series) at low levels. Occupational radiation monitoring may be required depending on ore grade and jurisdiction. |
-| **Eye Irritation** | Dust causes mechanical irritation to eyes. |
-| **Crystalline Silica (trace)** | Some zircon sands may contain trace free silica as an impurity. If present, respirable crystalline silica is a known carcinogen. |
-
-### What is NOT Dangerous
-
-| Property | Detail |
-|---|---|
-| **Fire / Explosion** | Non-combustible. No fire or explosion risk. |
-| **Skin Contact** | Not toxic through skin. Causes only mild mechanical irritation. |
-| **Ingestion** | Practically non-toxic orally (LD₅₀ > 5,000 mg/kg rat). |
-| **Water Reactivity** | Insoluble and inert in water. |
-| **Chemical Stability** | Stable under all normal conditions. |
-| **Environmental** | Not classified as environmentally hazardous. Does not bioaccumulate. |
-| **Carcinogenicity** | Zirconium silicate itself is not classified as carcinogenic by IARC. |
-| **Sensitization** | Not a skin or respiratory sensitizer. |
-
----
-
-## Exposure Limits
-
-| Substance | Limit | Authority |
-|---|---|---|
-| Zirconium compounds (as Zr) | 5 mg/m³ TWA | OSHA PEL |
-| Zirconium compounds (as Zr) | 5 mg/m³ TWA; 10 mg/m³ STEL | ACGIH TLV |
-| Nuisance dust (PNOR) | 10 mg/m³ total; 5 mg/m³ respirable | OSHA PEL |
-
----
-
-## Required Protective Equipment
-
-| Equipment | When Required |
-|---|---|
-| Dust respirator (N95+) | Whenever airborne dust exceeds OEL |
-| Safety glasses / goggles | All handling operations |
-| Work gloves | All handling operations |
-| Coveralls | Dusty processing environments |
-| Local exhaust ventilation | Grinding, milling, and transfer operations |
-
----
-
-## First Aid
-
-| Exposure | Action |
-|---|---|
-| **Inhaled** | Move to fresh air. Give oxygen if breathing is difficult. Seek medical attention if symptoms persist. |
-| **Eyes** | Flush with water for 15 minutes. Remove contact lenses. Get medical help if irritation continues. |
-| **Skin** | Wash with soap and water. |
-| **Swallowed** | Rinse mouth. Do not induce vomiting. Seek medical attention only if large amount ingested. |
-
----
-
-## Stability and Incompatibility
+## SECTION 3 — HAZARDS IDENTIFICATION
 
 | | |
 |---|---|
-| **Stable** | Yes — under all normal storage and handling conditions |
-| **Avoid** | Hydrofluoric acid (dissolves zircon); strong alkalis at high temperature |
-| **Decomposition** | Dissociates to ZrO₂ + SiO₂ only above ~1,700 °C |
-| **Polymerization** | Will not occur |
+| **PRIMARY ROUTES OF ENTRY** | ☒ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☐ Ingestion |
+| **EMERGENCY OVERVIEW** | White to brown granular sand or fine powder. Odorless. Non-combustible. Prolonged inhalation of respirable dust may cause lung damage (pneumoconiosis). Contains trace naturally occurring radioactive materials (NORM — uranium and thorium decay series). Insoluble in water. Stable under normal conditions. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness, tearing. *Skin Contact:* Mild mechanical irritation only. *Inhalation:* Prolonged or repeated inhalation of respirable dust may cause pneumoconiosis (zirconium lung). *Ingestion:* Practically non-toxic; no significant effects expected. *Chronic Hazards:* Chronic dust inhalation may lead to pulmonary fibrosis. NORM exposure may require occupational radiation monitoring depending on ore grade. Not listed by IARC, NTP, or OSHA as a carcinogen. *Physical Hazards:* None. |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing respiratory conditions (asthma, bronchitis, emphysema). |
 
 ---
 
-## Storage and Handling
+## SECTION 4 — FIRST AID MEASURES
 
-- Store dry in sealed containers
-- Avoid generating airborne dust during transfer
-- Use wet methods or HEPA vacuum for cleanup
-- Keep away from hydrofluoric acid
-- No special temperature requirements
-- Monitor for NORM compliance per local regulations
-
----
-
-## Transport
-
-Not regulated as dangerous goods under DOT, IATA, IMDG, or ADR/RID.
-
-**Exception:** If NORM activity exceeds regulatory thresholds, transport as UN Class 7 (Radioactive Material) may apply.
-
----
-
-## Disposal
-
-Dispose per local regulations. Generally not hazardous waste. Check NORM disposal requirements based on radioactivity levels.
-
----
-
-## Regulatory Status
-
-| Regulation | Status |
+| | |
 |---|---|
-| OSHA HCS | Not classified as hazardous (dust limits apply) |
-| TSCA Inventory | Listed |
-| REACH | Registered |
-| CERCLA/SARA | Not listed |
-| EU CLP | Not classified (when NORM below thresholds) |
+| **SKIN CONTACT** | Wash with soap and water. Remove contaminated clothing and launder before reuse. No special treatment required. |
+| **EYE CONTACT** | Immediately flush eyes with plenty of water for at least 15 minutes. If easy to do, remove contact lenses. Seek medical attention if irritation persists. |
+| **INHALATION** | Remove to fresh air. If not breathing, give artificial respiration. If breathing is difficult, give oxygen. Seek medical attention if symptoms persist. |
+| **INGESTION** | Rinse mouth with water. Do not induce vomiting. Practically non-toxic orally (LD₅₀ > 5,000 mg/kg rat). Seek medical attention only if large quantity ingested. |
 
 ---
 
-**Prepared:** 2026-08-25 | **Disclaimer:** This SDS provides guidance for safe handling and use. Data is believed reliable but no warranty is expressed or implied. Users are responsible for regulatory compliance. Placeholder fields [in brackets] must be completed by the supplier.
+## SECTION 5 — FIRE FIGHTING MEASURES
+
+| | |
+|---|---|
+| **FLASH POINT** | Non-combustible |
+| **FLAMMABLE LIMITS** | Not applicable |
+| **EXTINGUISHING MEDIA** | Use extinguishing media appropriate for surrounding fire. Product does not burn. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | Wear SCBA and full protective gear in enclosed/confined areas to avoid dust inhalation. |
+| **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. Zircon sand is non-flammable and non-explosive. |
+
+---
+
+## SECTION 6 — ACCIDENTAL RELEASE MEASURES
+
+| | |
+|---|---|
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (dust mask, goggles, gloves). Avoid generating airborne dust. Sweep or vacuum using wet methods or HEPA-filtered vacuum. Do not dry sweep. Collect in suitable containers for recycling or disposal. Prevent entry into drains, waterways, and sewers. |
+
+---
+
+## SECTION 7 — HANDLING AND STORAGE
+
+| | |
+|---|---|
+| **HANDLING** | Avoid generating and inhaling dust. Use adequate ventilation or local exhaust. Wear appropriate PPE. Practice good industrial hygiene — wash hands before eating, drinking, or smoking. |
+| **STORAGE** | Store in dry conditions in sealed containers. Keep away from hydrofluoric acid. No special temperature requirements. Check NORM regulatory requirements for storage as applicable. |
+
+---
+
+## SECTION 8 — EXPOSURE CONTROLS / PERSONAL PROTECTION
+
+| | |
+|---|---|
+| **RESPIRATORY PROTECTION** | NIOSH-approved dust respirator (N95 or higher) when airborne dust exceeds occupational exposure limits. |
+| **VENTILATION** | Local exhaust ventilation at points of dust generation. General dilution ventilation in work areas. |
+| **PROTECTIVE GLOVES** | Leather or cotton work gloves. |
+| **EYE PROTECTION** | Safety glasses with side shields. Dust-tight goggles in high-dust environments. |
+| **OTHER PROTECTIVE CLOTHING** | Standard work clothing. Coveralls in dusty processing operations. |
+
+---
+
+## SECTION 9 — PHYSICAL AND CHEMICAL PROPERTIES
+
+| | |
+|---|---|
+| **APPEARANCE** | White to brown granular sand or fine powder |
+| **ODOR** | Odorless |
+| **MOLECULAR WEIGHT** | 183.31 g/mol |
+| **BOILING POINT** | Not applicable (decomposes) |
+| **MELTING POINT** | 2,550 °C (4,622 °F) |
+| **SPECIFIC GRAVITY** | 4.56–4.70 |
+| **BULK DENSITY** | ~2,700 kg/m³ |
+| **VAPOR PRESSURE** | Not applicable |
+| **SOLUBILITY IN WATER** | Insoluble |
+| **pH** | Not applicable (insoluble solid) |
+| **HARDNESS (MOHS)** | 7.5 |
+| **REFRACTIVE INDEX** | 1.92–1.96 |
+| **% VOLATILE** | None |
+
+---
+
+## SECTION 10 — STABILITY AND REACTIVITY
+
+| | |
+|---|---|
+| **STABILITY** | Stable under normal conditions of use and storage. |
+| **CONDITIONS TO AVOID** | Contact with hydrofluoric acid. |
+| **INCOMPATIBILITY (MATERIALS TO AVOID)** | Hydrofluoric acid (dissolves zircon). Strong alkalis at high temperature. |
+| **HAZARDOUS DECOMPOSITION OR BYPRODUCTS** | At very high temperatures (> 1,700 °C), may dissociate into ZrO₂ and SiO₂. |
+| **HAZARDOUS POLYMERIZATION** | Will not occur. |
+
+---
+
+## SECTION 11 — TOXICOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ACUTE TOXICITY** | Oral LD₅₀ (rat): > 5,000 mg/kg — practically non-toxic. Dermal: low toxicity. Inhalation LC₅₀: not established. |
+| **CHRONIC TOXICITY** | Prolonged inhalation of respirable dust may cause pneumoconiosis (zirconium lung). |
+| **CARCINOGENICITY** | Not classified as carcinogenic by IARC, NTP, or OSHA. Note: trace free crystalline silica, if present as impurity, is classified as IARC Group 1. |
+| **IRRITATION** | Skin: mild mechanical irritation. Eye: mechanical irritation from dust. |
+| **SENSITIZATION** | Not known to be a skin or respiratory sensitizer. |
+| **NORM** | Low-level radioactivity from naturally occurring U and Th. Monitor per jurisdictional requirements. |
+
+---
+
+## SECTION 12 — ECOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ECOTOXICITY** | Low aquatic toxicity. Practically insoluble in water. |
+| **PERSISTENCE / DEGRADABILITY** | Inorganic mineral. Does not biodegrade. Naturally occurring. |
+| **BIOACCUMULATION** | Not expected to bioaccumulate. |
+| **MOBILITY** | Low mobility in soil. Settles as sediment. |
+
+---
+
+## SECTION 13 — DISPOSAL CONSIDERATIONS
+
+| | |
+|---|---|
+| **WASTE DISPOSAL METHOD** | Dispose of in accordance with applicable local, state, and federal regulations. Generally not classified as hazardous waste. Check NORM regulatory requirements for disposal of radioactive material if applicable. Recycling and recovery preferred. |
+
+---
+
+## SECTION 14 — TRANSPORT INFORMATION
+
+| | |
+|---|---|
+| **DOT (US)** | Not regulated as dangerous goods |
+| **IATA** | Not regulated |
+| **IMDG** | Not regulated |
+| **ADR/RID** | Not regulated |
+| **NOTE** | If NORM activity concentration exceeds regulatory thresholds, transport as UN Class 7 (Radioactive Material) may be required. Consult local regulations. |
+
+---
+
+## SECTION 15 — REGULATORY INFORMATION
+
+| | |
+|---|---|
+| **OSHA** | Regulated under 29 CFR 1910.1000 (Table Z-1) for zirconium compounds |
+| **TSCA** | Listed on the TSCA Inventory |
+| **REACH** | Pre-registered / registered substance |
+| **CERCLA / SARA** | Not listed as a hazardous substance |
+| **EU CLP** | Not classified as hazardous (when NORM below thresholds) |
+| **STATE REGULATIONS** | Check state-specific regulations for NORM |
+
+---
+
+## SECTION 16 — OTHER INFORMATION
+
+| | |
+|---|---|
+| **PREPARED BY** | [EHS Department / Company Name] |
+| **DATE OF PREPARATION** | 2026-08-25 |
+| **SUPERSEDES** | New document |
+
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. However, no warranty, express or implied, is made regarding the accuracy, adequacy, completeness, or reliability of this information. This MSDS is intended to provide a brief summary of our knowledge and guidance regarding the use of this material. The user is responsible for determining the suitability of this information for their own particular use and for ensuring compliance with all applicable laws and regulations.

@@ -1,162 +1,192 @@
-# Safety Data Sheet — Ilmenite (Iron Titanium Oxide)
+# Material Safety Data Sheet
+
+**MSDS No.** ILM-001 Rev. 1
+**Emergency Phone No.** [Emergency Contact Number]
+
+---
+
+## SECTION 1 — PRODUCT NAME & MANUFACTURER INFORMATION
 
 | | |
 |---|---|
-| **Product** | Ilmenite Sand |
-| **Chemical Name** | Iron(II) Titanium(IV) Oxide |
-| **Formula** | FeTiO₃ |
-| **CAS No.** | 12168-52-4 |
-| **Revision Date** | 2026-08-25 |
+| **PRODUCT NAME** | Ilmenite Sand — Iron Titanium Oxide |
+| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
+| **STREET ADDRESS** | [Street Address] |
+| **CITY / STATE / ZIP** | [City, State ZIP] |
 
 ---
 
-## Product Specifications
+## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| Property | Value |
-|---|---|
-| Appearance | Black to dark brown granular sand / powder |
-| Odor | Odorless |
-| Molecular Weight | 151.73 g/mol |
-| Specific Gravity | 4.70–4.79 g/cm³ |
-| Bulk Density | 2,500–2,800 kg/m³ |
-| Melting Point | 1,365 °C |
-| Hardness (Mohs) | 5–6 |
-| Solubility in Water | Insoluble |
-| pH | N/A (insoluble solid) |
-| Flash Point | Non-combustible |
-| Magnetic Properties | Weakly magnetic |
-| Crystal System | Trigonal (rhombohedral) |
+| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+|---|---|---|---|---|
+| Iron Titanium Oxide, FeTiO₃ (CAS 12168-52-4) | 85–98 | NE | NE | |
+| Iron Oxide, Fe₂O₃ / FeO (CAS 1309-37-1 / 1345-25-1) | 1–10 | 5 | 10 | mg/m³ |
+| Manganese Oxide, MnO (CAS 1344-43-0) | < 3 | NE | NE | |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 2 | NE | NE | |
+| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | < 0.5 | 0.5 | 0.5 | mg/m³ (as Cr) |
+| NORM (U, Th decay series) | < 0.2 | NE | NE | |
+| Non-hazardous ingredients* | Balance | NE | NE | |
+
+*Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
 ---
 
-## Composition
-
-| Component | CAS No. | % |
-|---|---|---|
-| Iron Titanium Oxide (FeTiO₃) | 12168-52-4 | 85–98 |
-| Iron Oxide (Fe₂O₃ / FeO) | 1309-37-1 | 1–10 |
-| Manganese Oxide (MnO) | 1344-43-0 | < 3 |
-| Silicon Dioxide (SiO₂) | 7631-86-9 | < 2 |
-| Chromium Oxide (Cr₂O₃) | 1308-38-9 | < 0.5 |
-| NORM (U, Th series) | — | < 0.2 |
-
----
-
-## Uses and Applications
-
-- Primary feedstock for titanium dioxide (TiO₂) pigment production
-- Titanium metal smelting feedstock
-- Welding electrode coatings
-- Heavy mineral sands concentrate
-- Foundry sand additive
-- Steel fluxing agent
-
----
-
-## Hazard Summary
-
-### What IS Dangerous
-
-| Hazard | Detail |
-|---|---|
-| **Dust Inhalation** | Prolonged inhalation of respirable dust may cause siderosis (iron-related pneumoconiosis) — a benign lung condition showing X-ray opacities but generally without fibrosis. This is the primary health risk. |
-| **Eye Irritation** | Dust causes mechanical irritation and abrasion to eyes. |
-| **NORM (trace)** | May contain trace naturally occurring radioactive materials depending on ore source. |
-
-### What is NOT Dangerous
-
-| Property | Detail |
-|---|---|
-| **Fire / Explosion** | Non-combustible. No fire or explosion risk. |
-| **Skin Contact** | Not toxic through skin. Only mild mechanical irritation. May stain skin. |
-| **Ingestion** | Practically non-toxic orally (LD₅₀ > 5,000 mg/kg rat). |
-| **Water Reactivity** | Insoluble and inert in water. |
-| **Chemical Stability** | Stable under all normal conditions. |
-| **Environmental** | Not classified as environmentally hazardous. Does not bioaccumulate. Naturally occurring mineral. |
-| **Carcinogenicity** | Ilmenite is not classified as carcinogenic. IARC Group 2B classification for TiO₂ applies to pure titanium dioxide powder, not to ilmenite ore. |
-| **Sensitization** | Not a skin or respiratory sensitizer. |
-| **Siderosis** | Although dust may cause siderosis, this is considered a benign condition that does not typically impair lung function. |
-
----
-
-## Exposure Limits
-
-| Substance | Limit | Authority |
-|---|---|---|
-| Iron oxide fume/dust (as Fe₂O₃) | 10 mg/m³ TWA | OSHA PEL |
-| Iron oxide fume/dust (as Fe) | 5 mg/m³ TWA (respirable) | ACGIH TLV |
-| Titanium dioxide (total dust) | 15 mg/m³ TWA | OSHA PEL |
-| Nuisance dust (PNOR) | 10 mg/m³ total; 5 mg/m³ respirable | OSHA PEL |
-
----
-
-## Required Protective Equipment
-
-| Equipment | When Required |
-|---|---|
-| Dust respirator (N95+) | Whenever airborne dust exceeds OEL |
-| Safety glasses / goggles | All handling operations |
-| Work gloves | All handling operations |
-| Coveralls | Dusty processing environments |
-| Local exhaust ventilation | Crushing, grinding, and transfer operations |
-
----
-
-## First Aid
-
-| Exposure | Action |
-|---|---|
-| **Inhaled** | Move to fresh air. Give oxygen if breathing is difficult. Seek medical attention if symptoms persist. |
-| **Eyes** | Flush with water for 15 minutes. Remove contact lenses. Get medical help if irritation continues. |
-| **Skin** | Wash with soap and water. Remove contaminated clothing. |
-| **Swallowed** | Rinse mouth. Do not induce vomiting. Seek medical attention if significant quantity ingested. |
-
----
-
-## Stability and Incompatibility
+## SECTION 3 — HAZARDS IDENTIFICATION
 
 | | |
 |---|---|
-| **Stable** | Yes — under all normal storage and handling conditions |
-| **Avoid** | Strong reducing conditions at high temperature (produces metallic iron); hydrofluoric acid |
-| **Incompatible** | Strong acids (slow dissolution), hydrofluoric acid |
-| **Decomposition** | Iron oxides and titanium dioxide at extremely high temperatures |
-| **Polymerization** | Will not occur |
+| **PRIMARY ROUTES OF ENTRY** | ☒ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☐ Ingestion |
+| **EMERGENCY OVERVIEW** | Black to dark brown granular sand or powder. Odorless. Non-combustible. Weakly magnetic. Prolonged inhalation of respirable dust may cause siderosis (iron-related pneumoconiosis). Insoluble in water. Stable under normal conditions. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness, tearing. *Skin Contact:* Mild mechanical irritation; may stain skin. *Inhalation:* Prolonged or repeated inhalation of respirable iron oxide dust may cause siderosis, a benign form of pneumoconiosis showing X-ray opacities without pulmonary fibrosis. *Ingestion:* Practically non-toxic; no significant effects expected. *Chronic Hazards:* Siderosis from chronic iron oxide dust exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. IARC Group 2B classification for TiO₂ applies to pure titanium dioxide, not ilmenite ore. *Physical Hazards:* None. |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing respiratory conditions (asthma, bronchitis, emphysema). |
 
 ---
 
-## Storage and Handling
+## SECTION 4 — FIRST AID MEASURES
 
-- Store in dry, covered areas in sealed containers
-- Avoid generating airborne dust during transfer
-- Use wet methods or HEPA vacuum for cleanup
-- Prevent moisture absorption
-- No special temperature requirements
-
----
-
-## Transport
-
-Not regulated as dangerous goods under DOT, IATA, IMDG, or ADR/RID.
-
----
-
-## Disposal
-
-Dispose per local regulations. Generally not hazardous waste. Recycling and recovery preferred. Check NORM regulations if applicable.
-
----
-
-## Regulatory Status
-
-| Regulation | Status |
+| | |
 |---|---|
-| OSHA HCS | Not classified as hazardous (iron oxide dust limits apply) |
-| TSCA Inventory | Listed |
-| REACH | Registered |
-| CERCLA/SARA | Not listed |
-| EU CLP | Not classified as hazardous |
+| **SKIN CONTACT** | Wash with soap and water. Remove contaminated clothing and launder before reuse. |
+| **EYE CONTACT** | Immediately flush eyes with plenty of water for at least 15 minutes. Remove contact lenses if easy to do. Seek medical attention if irritation persists. |
+| **INHALATION** | Remove to fresh air. If not breathing, give artificial respiration. If breathing is difficult, give oxygen. Seek medical attention if symptoms persist. |
+| **INGESTION** | Rinse mouth with water. Do not induce vomiting. Practically non-toxic (LD₅₀ > 5,000 mg/kg rat). Seek medical attention only if significant quantity ingested. |
 
 ---
 
-**Prepared:** 2026-08-25 | **Disclaimer:** This SDS provides guidance for safe handling and use. Data is believed reliable but no warranty is expressed or implied. Users are responsible for regulatory compliance.
+## SECTION 5 — FIRE FIGHTING MEASURES
+
+| | |
+|---|---|
+| **FLASH POINT** | Non-combustible |
+| **FLAMMABLE LIMITS** | Not applicable |
+| **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | Wear SCBA and full protective gear in enclosed areas. |
+| **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. Ilmenite is non-flammable and non-explosive. |
+
+---
+
+## SECTION 6 — ACCIDENTAL RELEASE MEASURES
+
+| | |
+|---|---|
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (dust mask, goggles, gloves). Avoid generating airborne dust. Sweep or vacuum using wet methods or HEPA-filtered vacuum. Collect in suitable containers for recycling or disposal. Prevent entry into drains and waterways. |
+
+---
+
+## SECTION 7 — HANDLING AND STORAGE
+
+| | |
+|---|---|
+| **HANDLING** | Avoid generating and inhaling dust. Use adequate ventilation. Wear appropriate PPE. Practice good industrial hygiene. |
+| **STORAGE** | Store in dry, covered areas in sealed containers. Prevent moisture absorption. No special temperature requirements. |
+
+---
+
+## SECTION 8 — EXPOSURE CONTROLS / PERSONAL PROTECTION
+
+| | |
+|---|---|
+| **RESPIRATORY PROTECTION** | NIOSH-approved dust respirator (N95 or higher) when airborne dust exceeds occupational exposure limits. |
+| **VENTILATION** | Local exhaust ventilation at points of dust generation. General dilution ventilation in work areas. |
+| **PROTECTIVE GLOVES** | Leather or cotton work gloves. |
+| **EYE PROTECTION** | Safety glasses with side shields. Dust-tight goggles in high-dust environments. |
+| **OTHER PROTECTIVE CLOTHING** | Standard work clothing. Coveralls in dusty operations. |
+
+---
+
+## SECTION 9 — PHYSICAL AND CHEMICAL PROPERTIES
+
+| | |
+|---|---|
+| **APPEARANCE** | Black to dark brown granular sand or powder |
+| **ODOR** | Odorless |
+| **MOLECULAR WEIGHT** | 151.73 g/mol |
+| **BOILING POINT** | Not applicable (decomposes) |
+| **MELTING POINT** | 1,365 °C (2,489 °F) |
+| **SPECIFIC GRAVITY** | 4.70–4.79 |
+| **BULK DENSITY** | 2,500–2,800 kg/m³ |
+| **VAPOR PRESSURE** | Not applicable |
+| **SOLUBILITY IN WATER** | Insoluble |
+| **pH** | Not applicable (insoluble solid) |
+| **HARDNESS (MOHS)** | 5–6 |
+| **MAGNETIC PROPERTIES** | Weakly magnetic |
+| **% VOLATILE** | None |
+
+---
+
+## SECTION 10 — STABILITY AND REACTIVITY
+
+| | |
+|---|---|
+| **STABILITY** | Stable under normal conditions of use and storage. |
+| **CONDITIONS TO AVOID** | Strongly reducing conditions at high temperature (may produce metallic iron). |
+| **INCOMPATIBILITY (MATERIALS TO AVOID)** | Strong acids (may slowly dissolve). Hydrofluoric acid. |
+| **HAZARDOUS DECOMPOSITION OR BYPRODUCTS** | Iron oxides and titanium dioxide at extremely high temperatures. |
+| **HAZARDOUS POLYMERIZATION** | Will not occur. |
+
+---
+
+## SECTION 11 — TOXICOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ACUTE TOXICITY** | Oral LD₅₀ (rat): > 5,000 mg/kg — practically non-toxic. Dermal: low toxicity. Inhalation LC₅₀: not established. |
+| **CHRONIC TOXICITY** | Prolonged inhalation may cause siderosis — a benign pneumoconiosis that does not typically impair lung function. |
+| **CARCINOGENICITY** | Not classified as carcinogenic by IARC, NTP, or OSHA. |
+| **IRRITATION** | Skin: mild mechanical irritation. Eye: mechanical irritation from dust. |
+| **SENSITIZATION** | Not known to be a skin or respiratory sensitizer. |
+
+---
+
+## SECTION 12 — ECOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ECOTOXICITY** | Low aquatic toxicity. Insoluble in water. |
+| **PERSISTENCE / DEGRADABILITY** | Inorganic mineral. Does not biodegrade. Naturally occurring. |
+| **BIOACCUMULATION** | Not expected to bioaccumulate. |
+| **MOBILITY** | Low mobility in soil. Settles as sediment. |
+
+---
+
+## SECTION 13 — DISPOSAL CONSIDERATIONS
+
+| | |
+|---|---|
+| **WASTE DISPOSAL METHOD** | Dispose of in accordance with applicable local, state, and federal regulations. Generally not classified as hazardous waste. Recycling and recovery preferred. Check NORM regulations if applicable. |
+
+---
+
+## SECTION 14 — TRANSPORT INFORMATION
+
+| | |
+|---|---|
+| **DOT (US)** | Not regulated as dangerous goods |
+| **IATA** | Not regulated |
+| **IMDG** | Not regulated |
+| **ADR/RID** | Not regulated |
+
+---
+
+## SECTION 15 — REGULATORY INFORMATION
+
+| | |
+|---|---|
+| **OSHA** | Regulated under 29 CFR 1910.1000 for iron oxide and nuisance dust |
+| **TSCA** | Listed on the TSCA Inventory |
+| **REACH** | Pre-registered / registered substance |
+| **CERCLA / SARA** | Not listed as a hazardous substance |
+| **EU CLP** | Not classified as hazardous |
+
+---
+
+## SECTION 16 — OTHER INFORMATION
+
+| | |
+|---|---|
+| **PREPARED BY** | [EHS Department / Company Name] |
+| **DATE OF PREPARATION** | 2026-08-25 |
+| **SUPERSEDES** | New document |
+
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. However, no warranty, express or implied, is made regarding the accuracy, adequacy, completeness, or reliability of this information. The user is responsible for determining the suitability of this information for their own particular use and for ensuring compliance with all applicable laws and regulations.

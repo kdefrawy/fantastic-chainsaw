@@ -1,164 +1,191 @@
-# Safety Data Sheet — Magnetite (Iron(II,III) Oxide)
+# Material Safety Data Sheet
+
+**MSDS No.** MAG-001 Rev. 1
+**Emergency Phone No.** [Emergency Contact Number]
+
+---
+
+## SECTION 1 — PRODUCT NAME & MANUFACTURER INFORMATION
 
 | | |
 |---|---|
-| **Product** | Magnetite |
-| **Chemical Name** | Iron(II,III) Oxide / Ferroferric Oxide |
-| **Formula** | Fe₃O₄ |
-| **CAS No.** | 1317-61-9 |
-| **Revision Date** | 2026-08-25 |
+| **PRODUCT NAME** | Magnetite — Iron(II,III) Oxide |
+| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
+| **STREET ADDRESS** | [Street Address] |
+| **CITY / STATE / ZIP** | [City, State ZIP] |
 
 ---
 
-## Product Specifications
+## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| Property | Value |
-|---|---|
-| Appearance | Black, heavy granular sand / fine powder |
-| Odor | Odorless |
-| Molecular Weight | 231.53 g/mol |
-| Specific Gravity | 5.17–5.18 g/cm³ |
-| Bulk Density | 2,900–3,200 kg/m³ |
-| Melting Point | 1,590 °C |
-| Hardness (Mohs) | 5.5–6.5 |
-| Solubility in Water | Insoluble |
-| pH | N/A (insoluble solid) |
-| Flash Point | Non-combustible |
-| Magnetic Properties | Strongly ferrimagnetic |
-| Crystal System | Cubic (inverse spinel) |
-| Electrical Conductivity | Semi-conductive |
+| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+|---|---|---|---|---|
+| Iron(II,III) Oxide, Fe₃O₄ (CAS 1317-61-9) | 90–99 | 5 | 10 | mg/m³ (as Fe₂O₃) |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 5 | NE | NE | |
+| Aluminum Oxide, Al₂O₃ (CAS 1344-28-1) | < 3 | NE | NE | |
+| Manganese Oxide, MnO (CAS 1344-43-0) | < 1 | NE | NE | |
+| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | < 1 | 10 | 15 | mg/m³ |
+| Non-hazardous ingredients* | Balance | NE | NE | |
+
+*Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
 ---
 
-## Composition
-
-| Component | CAS No. | % |
-|---|---|---|
-| Iron(II,III) Oxide (Fe₃O₄) | 1317-61-9 | 90–99 |
-| Silicon Dioxide (SiO₂) | 7631-86-9 | < 5 |
-| Aluminum Oxide (Al₂O₃) | 1344-28-1 | < 3 |
-| Manganese Oxide (MnO) | 1344-43-0 | < 1 |
-| Titanium Dioxide (TiO₂) | 13463-67-7 | < 1 |
-
----
-
-## Uses and Applications
-
-- Dense media separation (coal washing, mineral processing)
-- Heavy concrete aggregate and radiation shielding
-- Water treatment and filtration
-- Black pigment (coatings, paints)
-- Magnetic applications and ferrofluids
-- Foundry sand additive
-- Iron and steel feedstock
-
----
-
-## Hazard Summary
-
-### What IS Dangerous
-
-| Hazard | Detail |
-|---|---|
-| **Dust Inhalation (chronic)** | Prolonged inhalation of iron oxide dust may cause siderosis — a benign pneumoconiosis that shows on X-rays but generally does not impair lung function or cause fibrosis. |
-| **Eye Irritation** | Dust causes mechanical irritation to eyes. |
-| **Magnetic Interference** | Strongly magnetic. May affect pacemakers, sensitive electronics, magnetic storage media, and compasses. Keep away from these devices. |
-
-### What is NOT Dangerous
-
-| Property | Detail |
-|---|---|
-| **Fire / Explosion** | Non-combustible. No fire or explosion risk. |
-| **Skin Contact** | Not toxic through skin. Mild mechanical irritation only. May stain skin black. |
-| **Ingestion** | Practically non-toxic orally (LD₅₀ > 5,000 mg/kg rat). |
-| **Water Reactivity** | Insoluble and inert in water. |
-| **Chemical Stability** | Stable under all normal conditions. |
-| **Environmental** | Not classified as environmentally hazardous. Naturally occurring mineral. Does not bioaccumulate. |
-| **Carcinogenicity** | Not classified as carcinogenic (IARC Group 3 — not classifiable). |
-| **Sensitization** | Not a skin or respiratory sensitizer. |
-| **NORM** | Magnetite does not typically contain significant radioactive materials. |
-| **Acute Toxicity** | No acute toxic effects by any route of exposure. |
-
----
-
-## Exposure Limits
-
-| Substance | Limit | Authority |
-|---|---|---|
-| Iron oxide fume/dust (as Fe₂O₃) | 10 mg/m³ TWA | OSHA PEL |
-| Iron oxide fume/dust (as Fe) | 5 mg/m³ TWA (respirable) | ACGIH TLV |
-| Nuisance dust (PNOR) | 10 mg/m³ total; 5 mg/m³ respirable | OSHA PEL |
-
----
-
-## Required Protective Equipment
-
-| Equipment | When Required |
-|---|---|
-| Dust respirator (N95+) | When airborne dust exceeds OEL |
-| Safety glasses / goggles | All handling operations |
-| Work gloves | All handling operations |
-| Standard work clothing | Normal operations |
-| Local exhaust ventilation | Grinding, milling, and transfer operations |
-
----
-
-## First Aid
-
-| Exposure | Action |
-|---|---|
-| **Inhaled** | Move to fresh air. Seek medical attention if symptoms persist. |
-| **Eyes** | Flush with water for 15 minutes. Get medical help if irritation continues. |
-| **Skin** | Wash with soap and water. |
-| **Swallowed** | Rinse mouth. Seek medical attention only if large quantity ingested. |
-
----
-
-## Stability and Incompatibility
+## SECTION 3 — HAZARDS IDENTIFICATION
 
 | | |
 |---|---|
-| **Stable** | Yes — under all normal conditions |
-| **Avoid** | Strong reducing conditions; prolonged contact with strong acids |
-| **Incompatible** | Strong acids (slow dissolution); aluminum powder at high temperature (thermite reaction) |
-| **Decomposition** | Iron oxides (FeO, Fe₂O₃) at very high temperatures |
-| **Polymerization** | Will not occur |
+| **PRIMARY ROUTES OF ENTRY** | ☒ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☐ Ingestion |
+| **EMERGENCY OVERVIEW** | Black, heavy granular sand or fine powder. Odorless. Non-combustible. Strongly ferrimagnetic — may affect pacemakers, compasses, and sensitive electronic equipment. Excessive dust inhalation may cause respiratory irritation. Insoluble in water. Stable under normal conditions. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness. *Skin Contact:* Mild mechanical irritation; may stain skin black. *Inhalation:* Prolonged inhalation of respirable iron oxide dust may cause siderosis, a benign pneumoconiosis showing X-ray opacities without fibrosis or impaired lung function. *Ingestion:* Practically non-toxic; no significant effects expected. *Chronic Hazards:* Siderosis from chronic dust exposure — benign. Not classified as carcinogenic (IARC Group 3 — not classifiable). *Physical Hazards:* Strong magnetic field may interfere with medical implants and electronic devices. |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing respiratory conditions. Persons with cardiac pacemakers or implanted medical devices should maintain distance from bulk magnetite. |
 
 ---
 
-## Storage and Handling
+## SECTION 4 — FIRST AID MEASURES
 
-- Store in dry conditions in sealed containers
-- Keep away from sensitive magnetic equipment (hard drives, pacemakers, compasses)
-- Avoid generating airborne dust
-- Magnetite can be recovered magnetically after spills
-- Use wet methods or HEPA vacuum for dust cleanup
-- No special temperature requirements
-
----
-
-## Transport
-
-Not regulated as dangerous goods under DOT, IATA, IMDG, or ADR/RID.
-
----
-
-## Disposal
-
-Dispose per local regulations. Not classified as hazardous waste. Recycling and magnetic recovery preferred.
-
----
-
-## Regulatory Status
-
-| Regulation | Status |
+| | |
 |---|---|
-| OSHA HCS | Not classified as hazardous |
-| TSCA Inventory | Listed |
-| REACH | Registered |
-| CERCLA/SARA | Not listed |
-| EU CLP | Not classified as hazardous |
+| **SKIN CONTACT** | Wash with soap and water. Remove contaminated clothing. |
+| **EYE CONTACT** | Immediately flush eyes with plenty of water for at least 15 minutes. Seek medical attention if irritation persists. |
+| **INHALATION** | Remove to fresh air. Seek medical attention if symptoms persist. |
+| **INGESTION** | Rinse mouth with water. Practically non-toxic (LD₅₀ > 5,000 mg/kg rat). Seek medical attention only if large quantity ingested. |
 
 ---
 
-**Prepared:** 2026-08-25 | **Disclaimer:** This SDS provides guidance for safe handling and use. Data is believed reliable but no warranty is expressed or implied. Users are responsible for regulatory compliance.
+## SECTION 5 — FIRE FIGHTING MEASURES
+
+| | |
+|---|---|
+| **FLASH POINT** | Non-combustible |
+| **FLAMMABLE LIMITS** | Not applicable |
+| **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | Wear SCBA and full protective gear in enclosed areas. |
+| **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. Magnetite is non-flammable and non-explosive. |
+
+---
+
+## SECTION 6 — ACCIDENTAL RELEASE MEASURES
+
+| | |
+|---|---|
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE. Avoid generating airborne dust. Sweep or vacuum using wet methods or HEPA-filtered vacuum. Magnetite may be recovered magnetically. Collect in suitable containers. Prevent entry into drains and waterways. |
+
+---
+
+## SECTION 7 — HANDLING AND STORAGE
+
+| | |
+|---|---|
+| **HANDLING** | Avoid generating and inhaling dust. Use adequate ventilation. Note: material is strongly magnetic — keep away from sensitive equipment, pacemakers, magnetic media, and compasses. |
+| **STORAGE** | Store in dry conditions in sealed containers. Keep away from sensitive magnetic equipment. No special temperature requirements. |
+
+---
+
+## SECTION 8 — EXPOSURE CONTROLS / PERSONAL PROTECTION
+
+| | |
+|---|---|
+| **RESPIRATORY PROTECTION** | NIOSH-approved dust respirator (N95 or higher) when airborne dust exceeds OEL. |
+| **VENTILATION** | Local exhaust ventilation at points of dust generation. General dilution ventilation. |
+| **PROTECTIVE GLOVES** | Work gloves. |
+| **EYE PROTECTION** | Safety glasses with side shields. Goggles in high-dust conditions. |
+| **OTHER PROTECTIVE CLOTHING** | Standard work clothing. |
+
+---
+
+## SECTION 9 — PHYSICAL AND CHEMICAL PROPERTIES
+
+| | |
+|---|---|
+| **APPEARANCE** | Black, heavy granular sand or fine powder |
+| **ODOR** | Odorless |
+| **MOLECULAR WEIGHT** | 231.53 g/mol |
+| **BOILING POINT** | Not applicable (decomposes) |
+| **MELTING POINT** | 1,590 °C (2,894 °F) |
+| **SPECIFIC GRAVITY** | 5.17–5.18 |
+| **BULK DENSITY** | 2,900–3,200 kg/m³ |
+| **VAPOR PRESSURE** | Not applicable |
+| **SOLUBILITY IN WATER** | Insoluble |
+| **pH** | Not applicable (insoluble solid) |
+| **HARDNESS (MOHS)** | 5.5–6.5 |
+| **MAGNETIC PROPERTIES** | Strongly ferrimagnetic |
+| **% VOLATILE** | None |
+
+---
+
+## SECTION 10 — STABILITY AND REACTIVITY
+
+| | |
+|---|---|
+| **STABILITY** | Stable under normal conditions of use and storage. |
+| **CONDITIONS TO AVOID** | Strong reducing conditions. Prolonged exposure to strong acids. |
+| **INCOMPATIBILITY (MATERIALS TO AVOID)** | Strong acids (dissolves slowly). Aluminum powder at high temperature (thermite reaction). |
+| **HAZARDOUS DECOMPOSITION OR BYPRODUCTS** | Iron oxides (FeO, Fe₂O₃) at very high temperatures. |
+| **HAZARDOUS POLYMERIZATION** | Will not occur. |
+
+---
+
+## SECTION 11 — TOXICOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ACUTE TOXICITY** | Oral LD₅₀ (rat): > 5,000 mg/kg — practically non-toxic. |
+| **CHRONIC TOXICITY** | Prolonged inhalation may cause siderosis — benign, no impairment of lung function. |
+| **CARCINOGENICITY** | IARC Group 3 (not classifiable as carcinogenic). Not listed by NTP or OSHA. |
+| **IRRITATION** | Skin: mild mechanical. Eye: mechanical irritation from dust. |
+| **SENSITIZATION** | Not a sensitizer. |
+
+---
+
+## SECTION 12 — ECOLOGICAL INFORMATION
+
+| | |
+|---|---|
+| **ECOTOXICITY** | Low. Insoluble in water. Naturally occurring mineral. |
+| **PERSISTENCE / DEGRADABILITY** | Inorganic. Does not biodegrade. |
+| **BIOACCUMULATION** | Not expected. |
+| **MOBILITY** | Low. Dense material settles rapidly. |
+
+---
+
+## SECTION 13 — DISPOSAL CONSIDERATIONS
+
+| | |
+|---|---|
+| **WASTE DISPOSAL METHOD** | Dispose per local regulations. Not hazardous waste. Recycling and magnetic recovery preferred. |
+
+---
+
+## SECTION 14 — TRANSPORT INFORMATION
+
+| | |
+|---|---|
+| **DOT (US)** | Not regulated as dangerous goods |
+| **IATA** | Not regulated |
+| **IMDG** | Not regulated |
+| **ADR/RID** | Not regulated |
+
+---
+
+## SECTION 15 — REGULATORY INFORMATION
+
+| | |
+|---|---|
+| **OSHA** | Regulated under 29 CFR 1910.1000 for iron oxide fume/dust |
+| **TSCA** | Listed on the TSCA Inventory |
+| **REACH** | Registered substance |
+| **CERCLA / SARA** | Not listed |
+| **EU CLP** | Not classified as hazardous |
+
+---
+
+## SECTION 16 — OTHER INFORMATION
+
+| | |
+|---|---|
+| **PREPARED BY** | [EHS Department / Company Name] |
+| **DATE OF PREPARATION** | 2026-08-25 |
+| **SUPERSEDES** | New document |
+
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. No warranty, express or implied, is made. The user is responsible for compliance with all applicable regulations.
