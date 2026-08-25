@@ -1,5 +1,12 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** STB-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
 
@@ -10,9 +17,13 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Salt Tablets — Water Softener Salt |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Sodium Chloride (compacted tablet form) |
+| **CHEMICAL FORMULA** | NaCl |
+| **CAS NUMBER** | 7647-14-5 |
+| **SUPPLIED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | Water softener regeneration, brine production for ion-exchange systems, industrial water treatment |
+| **RESTRICTIONS ON USE** | Not for direct human consumption unless specifically labeled food-grade; not for deicing |
 
 ---
 
@@ -39,7 +50,7 @@ Produced from high-purity evaporated or vacuum salt. Generally does not contain 
 |---|---|
 | **PRIMARY ROUTES OF ENTRY** | ☐ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☒ Ingestion |
 | **EMERGENCY OVERVIEW** | White, compressed cylindrical or pillow-shaped tablets. Odorless. Non-combustible. Highly soluble in water. Designed for controlled, slow dissolution in water softener brine tanks. Brine solution is corrosive to carbon steel and iron. Due to tablet form, minimal dust generation under normal handling. |
-| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Causes stinging, tearing, redness on contact with salt dust or brine. *Skin Contact:* Extended contact with dry salt or brine causes dryness, cracking; may worsen existing skin conditions. *Inhalation:* Minimal dust from tablet form. Dust from broken tablets is a nuisance irritant only. *Ingestion:* Large ingestion causes nausea, vomiting, diarrhea, and risk of hypernatremia (elevated blood sodium). *Chronic Hazards:* None known for occupational exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. *Physical Hazards:* Brine is corrosive to metals not rated for salt service. Wet dissolved tablets on floors are a slip hazard. Bags are heavy (10–25 kg) — risk of back injury from improper lifting. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Causes stinging, tearing, redness on contact with salt dust or brine. *Skin Contact:* Extended contact with dry salt or brine causes dryness, cracking; may worsen existing skin conditions. *Inhalation:* Minimal dust from tablet form. Dust from broken tablets is a nuisance irritant only. *Ingestion:* Large ingestion causes nausea, vomiting, diarrhea, and risk of hypernatremia. *Chronic Hazards:* None known for occupational exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. *Physical Hazards:* Brine is corrosive to metals not rated for salt service. Wet dissolved tablets on floors are a slip hazard. Bags are heavy (10–25 kg) — risk of back injury from improper lifting. |
 | **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing skin conditions. Open wounds. Pre-existing kidney or cardiovascular conditions (if ingested in quantity). |
 
 ---
@@ -62,7 +73,7 @@ Produced from high-purity evaporated or vacuum salt. Generally does not contain 
 | **FLASH POINT** | Non-combustible |
 | **FLAMMABLE LIMITS** | Not applicable |
 | **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
-| **SPECIAL FIRE FIGHTING PROCEDURES** | No special measures required beyond standard firefighting equipment. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | No special measures required. |
 | **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. |
 
 ---
@@ -71,7 +82,7 @@ Produced from high-purity evaporated or vacuum salt. Generally does not contain 
 
 | | |
 |---|---|
-| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (gloves, eye protection). Sweep or shovel spilled tablets. Collect for reuse or disposal. Caution: broken/wet tablets create a slip hazard. Prevent large quantities of dissolved salt from entering waterways and storm drains. Wash residual with water if permitted by local regulations. |
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (gloves, eye protection). Sweep or shovel spilled tablets. Collect for reuse or disposal. Caution: broken/wet tablets create a slip hazard. Prevent large quantities of dissolved salt from entering waterways and storm drains. |
 
 ---
 
@@ -80,7 +91,7 @@ Produced from high-purity evaporated or vacuum salt. Generally does not contain 
 | | |
 |---|---|
 | **HANDLING** | Avoid prolonged skin and eye contact. Wash hands after handling. Use proper lifting techniques or mechanical handling for heavy bags. Avoid dropping or crushing tablets to minimize dust. |
-| **STORAGE** | Store in dry, covered areas protected from rain and humidity. Keep in original sealed packaging until use. Use corrosion-resistant containers — not bare steel. Store away from metals not rated for salt service. Store above ground level to avoid moisture wicking. First-in, first-out rotation to prevent caking. |
+| **STORAGE** | Store in dry, covered areas protected from rain and humidity. Keep in original sealed packaging until use. Use corrosion-resistant containers — not bare steel. Store above ground level to avoid moisture wicking. First-in, first-out rotation to prevent caking. |
 
 ---
 
@@ -190,7 +201,7 @@ Produced from high-purity evaporated or vacuum salt. Generally does not contain 
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 

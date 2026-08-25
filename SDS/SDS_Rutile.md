@@ -1,7 +1,16 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** RTL-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
+
+**Manufactured by:** Egyptian Black Sands Company (EBSC)
 
 ---
 
@@ -10,23 +19,31 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Rutile Sand — Natural Titanium Dioxide |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Titanium Dioxide (rutile crystal form) |
+| **CHEMICAL FORMULA** | TiO₂ |
+| **CAS NUMBER** | 13463-67-7 |
+| **DISTRIBUTED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | Titanium metal feedstock, TiO₂ pigment production, welding electrodes, ceramics |
+| **RESTRICTIONS ON USE** | None identified under normal industrial use |
 
 ---
 
 ## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+### Oxide Analysis (Typical)
+
+| COMPONENT | % | TLV | PEL | UNITS |
 |---|---|---|---|---|
-| Titanium Dioxide, TiO₂ — rutile (CAS 13463-67-7) | 92–98 | 10 | 15 | mg/m³ |
-| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | < 3 | 5 | 10 | mg/m³ |
-| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 2 | NE | NE | |
-| Zirconium Oxide, ZrO₂ (CAS 1314-23-4) | < 2 | NE | NE | |
-| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | < 0.5 | 0.5 | 0.5 | mg/m³ (as Cr) |
-| Vanadium Pentoxide, V₂O₅ (CAS 1314-62-1) | < 0.5 | 0.05 | 0.05 | mg/m³ (as V₂O₅) |
-| Non-hazardous ingredients* | Balance | NE | NE | |
+| **Titanium Dioxide, TiO₂** (CAS 13463-67-7) | **93.0–96.0** | 10 | 15 | mg/m³ |
+| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | 0.5–2.0 | 5 | 10 | mg/m³ |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | 0.5–1.5 | NE | NE | |
+| Zirconium Oxide, ZrO₂ (CAS 1314-23-4) | 0.3–1.0 | NE | NE | |
+| Aluminium Oxide, Al₂O₃ (CAS 1344-28-1) | 0.3–1.0 | NE | NE | |
+| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | 0.1–0.5 | 0.5 | 0.5 | mg/m³ (as Cr) |
+| Vanadium Pentoxide, V₂O₅ (CAS 1314-62-1) | 0.3–0.8 | 0.05 | 0.05 | mg/m³ |
+| Niobium Oxide, Nb₂O₅ (CAS 1313-96-8) | 0.1–0.5 | NE | NE | |
 
 *Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
@@ -188,7 +205,8 @@
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 

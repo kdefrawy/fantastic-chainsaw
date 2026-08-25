@@ -1,7 +1,16 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** ILM-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
+
+**Manufactured by:** Egyptian Black Sands Company (EBSC)
 
 ---
 
@@ -10,23 +19,34 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Ilmenite Sand — Iron Titanium Oxide |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Iron(II) Titanium(IV) Oxide |
+| **CHEMICAL FORMULA** | FeTiO₃ |
+| **CAS NUMBER** | 12168-52-4 |
+| **DISTRIBUTED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | TiO₂ pigment feedstock, titanium metal production, welding rod coatings, heavy mineral sands processing |
+| **RESTRICTIONS ON USE** | None identified under normal industrial use |
 
 ---
 
 ## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+### Oxide Analysis (Typical)
+
+| COMPONENT | % | TLV | PEL | UNITS |
 |---|---|---|---|---|
-| Iron Titanium Oxide, FeTiO₃ (CAS 12168-52-4) | 85–98 | NE | NE | |
-| Iron Oxide, Fe₂O₃ / FeO (CAS 1309-37-1 / 1345-25-1) | 1–10 | 5 | 10 | mg/m³ |
-| Manganese Oxide, MnO (CAS 1344-43-0) | < 3 | NE | NE | |
-| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 2 | NE | NE | |
-| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | < 0.5 | 0.5 | 0.5 | mg/m³ (as Cr) |
-| NORM (U, Th decay series) | < 0.2 | NE | NE | |
-| Non-hazardous ingredients* | Balance | NE | NE | |
+| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | 46.0–54.0 | 10 | 15 | mg/m³ |
+| Ferrous Oxide, FeO (CAS 1345-25-1) | 18.0–25.0 | NE | NE | |
+| Ferric Oxide, Fe₂O₃ (CAS 1309-37-1) | 15.0–25.0 | 5 | 10 | mg/m³ |
+| **Total Iron (as FeO + Fe₂O₃)** | **35.0–45.0** | | | |
+| Manganese Oxide, MnO (CAS 1344-43-0) | 0.5–3.0 | NE | NE | |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | 0.5–2.0 | NE | NE | |
+| Aluminium Oxide, Al₂O₃ (CAS 1344-28-1) | 0.5–1.5 | NE | NE | |
+| Magnesium Oxide, MgO (CAS 1309-48-4) | 0.3–1.5 | NE | NE | |
+| Chromium Oxide, Cr₂O₃ (CAS 1308-38-9) | 0.05–0.30 | 0.5 | 0.5 | mg/m³ (as Cr) |
+| Vanadium Pentoxide, V₂O₅ (CAS 1314-62-1) | 0.10–0.30 | 0.05 | 0.05 | mg/m³ |
+| NORM (U₃O₈ + ThO₂) | ≤ 0.02 | NE | NE | |
 
 *Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
@@ -38,7 +58,7 @@
 |---|---|
 | **PRIMARY ROUTES OF ENTRY** | ☒ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☐ Ingestion |
 | **EMERGENCY OVERVIEW** | Black to dark brown granular sand or powder. Odorless. Non-combustible. Weakly magnetic. Prolonged inhalation of respirable dust may cause siderosis (iron-related pneumoconiosis). Insoluble in water. Stable under normal conditions. |
-| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness, tearing. *Skin Contact:* Mild mechanical irritation; may stain skin. *Inhalation:* Prolonged or repeated inhalation of respirable iron oxide dust may cause siderosis, a benign form of pneumoconiosis showing X-ray opacities without pulmonary fibrosis. *Ingestion:* Practically non-toxic; no significant effects expected. *Chronic Hazards:* Siderosis from chronic iron oxide dust exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. IARC Group 2B classification for TiO₂ applies to pure titanium dioxide, not ilmenite ore. *Physical Hazards:* None. |
+| **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Mechanical irritation, redness, tearing. *Skin Contact:* Mild mechanical irritation; may stain skin. *Inhalation:* Prolonged or repeated inhalation of respirable iron oxide dust may cause siderosis, a benign form of pneumoconiosis showing X-ray opacities without pulmonary fibrosis. *Ingestion:* Practically non-toxic; no significant effects expected. *Chronic Hazards:* Siderosis from chronic iron oxide dust exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. IARC Group 2B classification for TiO₂ applies to pure titanium dioxide powder, not to ilmenite ore. *Physical Hazards:* None. |
 | **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing respiratory conditions (asthma, bronchitis, emphysema). |
 
 ---
@@ -185,8 +205,9 @@
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 
-**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. However, no warranty, express or implied, is made regarding the accuracy, adequacy, completeness, or reliability of this information. The user is responsible for determining the suitability of this information for their own particular use and for ensuring compliance with all applicable laws and regulations.
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. No warranty, express or implied, is made. The user is responsible for compliance with all applicable regulations.

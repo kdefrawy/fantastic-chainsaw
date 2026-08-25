@@ -1,7 +1,16 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** ZRC-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
+
+**Manufactured by:** Egyptian Black Sands Company (EBSC)
 
 ---
 
@@ -10,23 +19,32 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Zircon Sand — Zirconium Silicate |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Zirconium(IV) Silicate |
+| **CHEMICAL FORMULA** | ZrSiO₄ |
+| **CAS NUMBER** | 14940-68-2 |
+| **DISTRIBUTED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | Foundry sand, refractory materials, ceramics, abrasives, welding electrodes |
+| **RESTRICTIONS ON USE** | None identified under normal industrial use |
 
 ---
 
 ## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+### Oxide Analysis (Typical)
+
+| COMPONENT | % | TLV | PEL | UNITS |
 |---|---|---|---|---|
-| Zirconium Silicate, ZrSiO₄ (CAS 14940-68-2) | 95–67 | 5 | 5 | mg/m³ (as Zr) |
-| Hafnium Oxide, HfO₂ (CAS 12055-23-1) | < 2 | NE | NE | |
-| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | < 2 | 10 | 15 | mg/m³ |
-| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | < 1 | 5 | 10 | mg/m³ |
-| Silicon Dioxide, SiO₂ — bound in lattice (CAS 7631-86-9) | < 5 | NE | NE | |
-| NORM (U, Th decay series) | < 0.5 | NE | NE | |
-| Non-hazardous ingredients* | Balance | NE | NE | |
+| Zirconium Dioxide, ZrO₂ (CAS 1314-23-4) | 64.0–66.5 | 5 | 5 | mg/m³ (as Zr) |
+| Hafnium Oxide, HfO₂ (CAS 12055-23-1) | 1.0–1.8 | NE | NE | |
+| **ZrO₂ + HfO₂ (combined)** | **65.0–67.0** | | | |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | 32.0–33.5 | NE | NE | |
+| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | ≤ 0.15 | 10 | 15 | mg/m³ |
+| Iron Oxide, Fe₂O₃ (CAS 1309-37-1) | ≤ 0.10 | 5 | 10 | mg/m³ |
+| Aluminium Oxide, Al₂O₃ (CAS 1344-28-1) | ≤ 0.50 | NE | NE | |
+| Phosphorus Pentoxide, P₂O₅ (CAS 1314-56-3) | ≤ 0.15 | NE | NE | |
+| Uranium Oxide + Thorium Oxide (U₃O₈ + ThO₂) | ≤ 0.04 | NE | NE | |
 
 *Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
@@ -167,7 +185,7 @@
 | **IATA** | Not regulated |
 | **IMDG** | Not regulated |
 | **ADR/RID** | Not regulated |
-| **NOTE** | If NORM activity concentration exceeds regulatory thresholds, transport as UN Class 7 (Radioactive Material) may be required. Consult local regulations. |
+| **NOTE** | If NORM activity concentration exceeds regulatory thresholds, transport as UN Class 7 (Radioactive Material) may be required. |
 
 ---
 
@@ -180,7 +198,6 @@
 | **REACH** | Pre-registered / registered substance |
 | **CERCLA / SARA** | Not listed as a hazardous substance |
 | **EU CLP** | Not classified as hazardous (when NORM below thresholds) |
-| **STATE REGULATIONS** | Check state-specific regulations for NORM |
 
 ---
 
@@ -188,8 +205,9 @@
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 
-**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. However, no warranty, express or implied, is made regarding the accuracy, adequacy, completeness, or reliability of this information. This MSDS is intended to provide a brief summary of our knowledge and guidance regarding the use of this material. The user is responsible for determining the suitability of this information for their own particular use and for ensuring compliance with all applicable laws and regulations.
+**DISCLAIMER:** The information contained herein is provided in good faith and is believed to be correct as of the date of preparation. However, no warranty, express or implied, is made regarding the accuracy, adequacy, completeness, or reliability of this information. The user is responsible for determining the suitability of this information for their own particular use and for ensuring compliance with all applicable laws and regulations.

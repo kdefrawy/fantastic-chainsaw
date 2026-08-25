@@ -1,5 +1,12 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** DSL-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
 
@@ -10,9 +17,13 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Deicing Salt — Road Salt / Rock Salt |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Sodium Chloride (industrial grade with anti-caking agent) |
+| **CHEMICAL FORMULA** | NaCl |
+| **CAS NUMBER** | 7647-14-5 |
+| **SUPPLIED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | Road and highway deicing, ice control, snow removal, anti-icing treatment |
+| **RESTRICTIONS ON USE** | NOT for human or animal consumption; NOT for food processing |
 
 ---
 
@@ -42,7 +53,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | **PRIMARY ROUTES OF ENTRY** | ☐ Inhalation · ☐ Skin Absorption · ☒ Eye Contact · ☒ Ingestion |
 | **EMERGENCY OVERVIEW** | White to gray/brown crystalline granules or coarse powder. Odorless. May contain indicator dye. Non-combustible. Corrosive to metals and concrete when dissolved. Highly soluble in water. Harmful to vegetation and freshwater organisms at elevated concentrations. Due to high solubility, release into surface water or soil is harmful to aquatic life and vegetation. |
 | **EFFECTS OF OVEREXPOSURE** | *Eye Contact:* Corrosive; causes stinging, tearing, redness. Can cause eye burns with prolonged contact. *Skin Contact:* Causes dryness, cracking, and dermatitis on prolonged or repeated contact, especially on broken skin. *Inhalation:* Dust is a nuisance irritant to the respiratory tract. *Ingestion:* Causes nausea, vomiting, and diarrhea. Large ingestion can cause hypernatremia (dangerously elevated blood sodium). *Chronic Hazards:* None known for occupational exposure. Not listed by IARC, NTP, or OSHA as a carcinogen. *Physical Hazards:* Brine is highly corrosive to carbon steel, iron, aluminum, and reinforced concrete. Spilled granules on smooth floors are a slip hazard. |
-| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing skin conditions (eczema, dermatitis). Open wounds or cuts (salt causes pain and delays healing). Pre-existing kidney conditions (if ingested in quantity). |
+| **MEDICAL CONDITIONS AGGRAVATED BY EXPOSURE** | Pre-existing skin conditions (eczema, dermatitis). Open wounds or cuts. Pre-existing kidney conditions (if ingested in quantity). |
 
 ---
 
@@ -64,7 +75,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | **FLASH POINT** | Non-combustible |
 | **FLAMMABLE LIMITS** | Not applicable |
 | **EXTINGUISHING MEDIA** | Use media appropriate for surrounding fire. Product does not burn. |
-| **SPECIAL FIRE FIGHTING PROCEDURES** | No special measures required beyond standard firefighting equipment. When heated, may produce toxic fumes of hydrochloric acid (HCl) and sodium oxide. |
+| **SPECIAL FIRE FIGHTING PROCEDURES** | No special measures required. When heated, may produce toxic fumes of HCl and sodium oxide. |
 | **UNUSUAL FIRE & EXPLOSION HAZARDS** | None. |
 
 ---
@@ -73,7 +84,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 
 | | |
 |---|---|
-| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (gloves, eye protection). Sweep, shovel, or vacuum spilled material. Collect for reuse or disposal. Prevent large quantities from entering waterways, storm drains, and groundwater — sodium chloride is harmful to freshwater organisms and vegetation. Wash residual with large amounts of water if permitted by local regulations. Caution: wet salt on smooth surfaces is a slip hazard. |
+| **STEPS TO BE TAKEN IN CASE MATERIAL IS RELEASED OR SPILLED** | Wear appropriate PPE (gloves, eye protection). Sweep, shovel, or vacuum spilled material. Collect for reuse or disposal. Prevent large quantities from entering waterways, storm drains, and groundwater. Caution: wet salt on smooth surfaces is a slip hazard. |
 
 ---
 
@@ -82,7 +93,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | | |
 |---|---|
 | **HANDLING** | Avoid contact with eyes and prolonged skin contact. Wash hands after handling. Use in well-ventilated areas to minimize dust. Be aware that dissolved salt brine is corrosive to metals, concrete, and vegetation. |
-| **STORAGE** | Store in dry, covered area on impervious surface. Protect from rain and moisture to prevent caking and runoff. Store away from metals, concrete structures, and vegetation. Use corrosion-resistant containers (polyethylene, fiberglass). Not to be stored with food products. |
+| **STORAGE** | Store in dry, covered area on impervious surface. Protect from rain and moisture. Store away from metals, concrete structures, and vegetation. Use corrosion-resistant containers (polyethylene, fiberglass). Not to be stored with food products. |
 
 ---
 
@@ -90,9 +101,9 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 
 | | |
 |---|---|
-| **RESPIRATORY PROTECTION** | Dust mask (N95) during dusty loading and spreading operations. Not normally required for general handling. |
+| **RESPIRATORY PROTECTION** | Dust mask (N95) during dusty loading and spreading operations. |
 | **VENTILATION** | General ventilation adequate for most operations. Local exhaust for grinding or crushing. |
-| **PROTECTIVE GLOVES** | Chemical-resistant gloves (nitrile or PVC) for prolonged handling or brine contact. Waterproof gloves when handling brine. |
+| **PROTECTIVE GLOVES** | Chemical-resistant gloves (nitrile or PVC) for prolonged handling or brine contact. |
 | **EYE PROTECTION** | Safety glasses or goggles — especially critical for eye protection. |
 | **OTHER PROTECTIVE CLOTHING** | Standard work clothing. Waterproof clothing when handling brine solutions. |
 
@@ -112,7 +123,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | **VAPOR PRESSURE** | Negligible |
 | **SOLUBILITY IN WATER** | 357 g/L at 20 °C (highly soluble) |
 | **pH (SATURATED SOLUTION)** | 6.7–7.3 (neutral) |
-| **EUTECTIC TEMPERATURE** | -21.1 °C (-6 °F) — lowest effective deicing temperature |
+| **EUTECTIC TEMPERATURE** | -21.1 °C (-6 °F) |
 | **HYGROSCOPICITY** | Slightly hygroscopic above ~75% RH |
 | **% VOLATILE** | None |
 
@@ -150,7 +161,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | **PERSISTENCE / DEGRADABILITY** | Inorganic salt. Dissociates into Na⁺ and Cl⁻ ions. Does not biodegrade but dissipates through dilution. |
 | **BIOACCUMULATION** | Does not bioaccumulate. |
 | **MOBILITY** | Highly mobile — readily dissolves and migrates with water. |
-| **ENVIRONMENTAL NOTES** | Excessive application damages vegetation, contaminates freshwater bodies, and affects soil structure. Use per best management practices for deicing. |
+| **ENVIRONMENTAL NOTES** | Excessive application damages vegetation, contaminates freshwater bodies, and affects soil structure. Use per best management practices. |
 
 ---
 
@@ -183,7 +194,6 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 | **CERCLA / SARA** | Not listed (large waterway releases may trigger state reporting) |
 | **EU CLP** | Not classified as hazardous |
 | **FDA** | Not food-grade — industrial use only |
-| **STATE / LOCAL** | Many states regulate application rates and storage under stormwater management programs |
 
 ---
 
@@ -191,7 +201,7 @@ Calculated VOC: 0%. **Not food-grade. NOT for human or animal consumption.**
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 

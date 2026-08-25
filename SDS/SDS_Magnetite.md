@@ -1,7 +1,16 @@
 # Material Safety Data Sheet
 
+> **DEXPRO**
+> [DEXPRO Full Company Name]
+> [Street Address]
+> [City, State/Province, ZIP/Postal Code, Country]
+> Tel: [Phone Number] | Fax: [Fax Number]
+> Email: [Email Address] | Web: [Website]
+
 **MSDS No.** MAG-001 Rev. 1
 **Emergency Phone No.** [Emergency Contact Number]
+
+**Manufactured by:** Egyptian Black Sands Company (EBSC)
 
 ---
 
@@ -10,22 +19,33 @@
 | | |
 |---|---|
 | **PRODUCT NAME** | Magnetite — Iron(II,III) Oxide |
-| **MANUFACTURER'S NAME & TELEPHONE NUMBER** | [Company Name] — [Phone Number] |
-| **STREET ADDRESS** | [Street Address] |
-| **CITY / STATE / ZIP** | [City, State ZIP] |
+| **CHEMICAL NAME** | Iron(II,III) Oxide / Ferroferric Oxide |
+| **CHEMICAL FORMULA** | Fe₃O₄ |
+| **CAS NUMBER** | 1317-61-9 |
+| **DISTRIBUTED BY** | DEXPRO — [Full Company Name, Address, Phone] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
+| **EMERGENCY TELEPHONE** | [Emergency Contact Number] |
+| **RECOMMENDED USE** | Dense media separation, heavy concrete aggregate, water treatment, pigments, magnetic applications, iron/steel feedstock |
+| **RESTRICTIONS ON USE** | None identified under normal industrial use |
 
 ---
 
 ## SECTION 2 — COMPOSITION / HAZARDOUS INGREDIENTS
 
-| PRODUCT CONSISTS OF | % | TLV | PEL | UNITS |
+### Chemical Analysis (Typical)
+
+| COMPONENT | % | TLV | PEL | UNITS |
 |---|---|---|---|---|
-| Iron(II,III) Oxide, Fe₃O₄ (CAS 1317-61-9) | 90–99 | 5 | 10 | mg/m³ (as Fe₂O₃) |
-| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | < 5 | NE | NE | |
-| Aluminum Oxide, Al₂O₃ (CAS 1344-28-1) | < 3 | NE | NE | |
-| Manganese Oxide, MnO (CAS 1344-43-0) | < 1 | NE | NE | |
-| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | < 1 | 10 | 15 | mg/m³ |
-| Non-hazardous ingredients* | Balance | NE | NE | |
+| **Total Iron, Fe** | **68.0–72.0** | 5 | 10 | mg/m³ (as Fe₂O₃) |
+| Iron(II,III) Oxide, Fe₃O₄ (CAS 1317-61-9) | 90.0–95.0 | 5 | 10 | mg/m³ (as Fe₂O₃) |
+| Silicon Dioxide, SiO₂ (CAS 7631-86-9) | 1.0–5.0 | NE | NE | |
+| Aluminium Oxide, Al₂O₃ (CAS 1344-28-1) | 0.5–3.0 | NE | NE | |
+| Titanium Dioxide, TiO₂ (CAS 13463-67-7) | 0.5–2.0 | 10 | 15 | mg/m³ |
+| Manganese Oxide, MnO (CAS 1344-43-0) | 0.1–0.5 | NE | NE | |
+| Calcium Oxide, CaO (CAS 1305-78-8) | 0.1–0.5 | NE | NE | |
+| Magnesium Oxide, MgO (CAS 1309-48-4) | 0.1–0.5 | NE | NE | |
+| Sulphur, S | ≤ 0.10 | NE | NE | |
+| Phosphorus, P | ≤ 0.05 | NE | NE | |
 
 *Unlisted ingredients are not considered hazardous under the OSHA Hazard Communication Standard (29 CFR 1910.1200).
 
@@ -184,7 +204,8 @@
 
 | | |
 |---|---|
-| **PREPARED BY** | [EHS Department / Company Name] |
+| **PREPARED BY** | DEXPRO — [EHS Department] |
+| **MANUFACTURED BY** | Egyptian Black Sands Company (EBSC) |
 | **DATE OF PREPARATION** | 2026-08-25 |
 | **SUPERSEDES** | New document |
 
