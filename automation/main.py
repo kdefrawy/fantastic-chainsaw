@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from automation.generators.verification import generate_verification_sheet
 from automation.generators.reports import generate_compliance_report, generate_readiness_report
+from automation.generators.dashboard import generate_implementation_dashboard
 
 TEMPLATES_DIR = Path(__file__).resolve().parent / "templates"
 
@@ -124,6 +125,12 @@ def cmd_readiness(args):
         print(output)
 
 
+def cmd_dashboard(args):
+    output = generate_implementation_dashboard(args.output)
+    if not args.output:
+        print(output)
+
+
 def cmd_all(args):
     shipment = resolve_shipment(args)
     out_dir = Path(args.output_dir) if args.output_dir else None
@@ -148,6 +155,15 @@ def cmd_all(args):
         else:
             print(output)
             print("\n")
+
+    dash_path = None
+    if out_dir:
+        dash_path = str(out_dir / "implementation_dashboard.txt")
+    output = generate_implementation_dashboard(dash_path)
+    if dash_path:
+        print(f"  [DASHBOARD] -> {dash_path}")
+    else:
+        print(output)
 
 
 def cmd_batch(args):
@@ -230,6 +246,9 @@ def main():
     p_batch.add_argument("input_dir", help="Directory containing shipment JSON files")
     p_batch.add_argument("-d", "--output-dir", default="output", help="Output directory (default: output)")
 
+    p_dashboard = sub.add_parser("dashboard", help="Generate implementation dashboard")
+    p_dashboard.add_argument("-o", "--output", help="Output file path")
+
     sub.add_parser("templates", help="List available product templates")
     sub.add_parser("sample", help="Print sample shipment JSON")
 
@@ -240,6 +259,7 @@ def main():
         "compliance": cmd_compliance,
         "readiness": cmd_readiness,
         "all": cmd_all,
+        "dashboard": cmd_dashboard,
         "batch": cmd_batch,
         "templates": cmd_templates,
         "sample": cmd_sample,
