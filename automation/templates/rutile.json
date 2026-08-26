@@ -1,0 +1,27 @@
+{
+  "reference": "",
+  "product": "Rutile Sand",
+  "hs_code": "2614.00",
+  "eccn": "EAR99",
+  "destination": "",
+  "incoterm": "CIF",
+  "value": 0,
+  "currency": "USD",
+  "weight_kg": 0,
+  "parties": {
+    "exporter": "DEXPRO International Trading",
+    "manufacturer": "Egyptian Black Sands Company (EBSC)",
+    "consignee": "",
+    "notify_party": "",
+    "freight_forwarder": ""
+  },
+  "end_use": "",
+  "certificate_of_origin_required": true,
+  "preferential_origin": false,
+  "lc_required": false,
+  "dangerous_goods": false,
+  "export_license_required": false,
+  "documents_provided": [],
+  "document_data": {},
+  "completed_steps": []
+}

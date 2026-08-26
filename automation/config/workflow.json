@@ -1,0 +1,164 @@
+[
+  {
+    "step": 1,
+    "touchpoint": "Order ingestion",
+    "description": "ERP/CRM pulls order data. Validates incoterms, destination, product master.",
+    "auto": "Auto",
+    "manual_touch": "Exception review",
+    "blocking_risk": "Low",
+    "systems": "ERP, CRM"
+  },
+  {
+    "step": 2,
+    "touchpoint": "Product classification",
+    "description": "AI reads specs, assigns HS code. Cross-checks WCO database.",
+    "auto": "Auto",
+    "manual_touch": "Human review for new products",
+    "blocking_risk": "Medium",
+    "systems": "WCO, AI engine"
+  },
+  {
+    "step": 3,
+    "touchpoint": "Export license check",
+    "description": "Scans against dual-use lists, ITAR, EAR, national controls.",
+    "auto": "Auto",
+    "manual_touch": "License application if required",
+    "blocking_risk": "High",
+    "systems": "BIS, national authorities"
+  },
+  {
+    "step": 4,
+    "touchpoint": "Sanctions screening",
+    "description": "Real-time check OFAC, EU, UN, HMT. Screens all parties.",
+    "auto": "Auto",
+    "manual_touch": "Compliance officer clearance on match",
+    "blocking_risk": "Critical",
+    "systems": "Watchlist aggregator"
+  },
+  {
+    "step": 5,
+    "touchpoint": "Duty & tax calculation",
+    "description": "Pulls tariff rates, calculates landed cost with VAT/excise.",
+    "auto": "Auto",
+    "manual_touch": "Rate verification for new countries",
+    "blocking_risk": "Low",
+    "systems": "Tariff DB, trade agreement engine"
+  },
+  {
+    "step": 6,
+    "touchpoint": "Commercial invoice",
+    "description": "Auto-populates from order. Validates currency, value, required statements.",
+    "auto": "Auto",
+    "manual_touch": "Final sign-off",
+    "blocking_risk": "Medium",
+    "systems": "ERP, e-signature"
+  },
+  {
+    "step": 7,
+    "touchpoint": "Packing list",
+    "description": "Pulls weight/dimensions from WMS. Validates carrier restrictions.",
+    "auto": "Auto",
+    "manual_touch": "Warehouse confirmation",
+    "blocking_risk": "Low",
+    "systems": "WMS"
+  },
+  {
+    "step": 8,
+    "touchpoint": "Certificate of origin",
+    "description": "Determines origin rules. REX for EU, chamber API for others.",
+    "auto": "Auto",
+    "manual_touch": "Chamber approval/stamp",
+    "blocking_risk": "Medium",
+    "systems": "Chamber of Commerce, EU REX"
+  },
+  {
+    "step": 9,
+    "touchpoint": "Shipper's letter of instruction",
+    "description": "Routes to forwarder with handling instructions.",
+    "auto": "Auto",
+    "manual_touch": "",
+    "blocking_risk": "Low",
+    "systems": "Forwarder system"
+  },
+  {
+    "step": 10,
+    "touchpoint": "Freight booking",
+    "description": "APIs query carriers. Ranks by cost, time, reliability.",
+    "auto": "Auto",
+    "manual_touch": "User selects carrier",
+    "blocking_risk": "Low",
+    "systems": "Carrier APIs, TMS"
+  },
+  {
+    "step": 11,
+    "touchpoint": "Export customs declaration",
+    "description": "Files to national customs: ACE, CDS, NCTS, ACI, NACCS.",
+    "auto": "Auto",
+    "manual_touch": "Exception handling",
+    "blocking_risk": "High",
+    "systems": "Customs APIs"
+  },
+  {
+    "step": 12,
+    "touchpoint": "Pre-shipment inspection",
+    "description": "Schedules SGS/BV/Intertek if required by destination.",
+    "auto": "External",
+    "manual_touch": "Inspection coordination",
+    "blocking_risk": "Medium",
+    "systems": "Inspection bodies"
+  },
+  {
+    "step": 13,
+    "touchpoint": "Insurance coverage",
+    "description": "Auto-calculates coverage. Issues policy or validates open cover.",
+    "auto": "Auto",
+    "manual_touch": "Coverage review for high-value",
+    "blocking_risk": "Low",
+    "systems": "Insurance APIs"
+  },
+  {
+    "step": 14,
+    "touchpoint": "Trade finance doc pack",
+    "description": "OCR reads L/C terms. Auto-drafts docs. Discrepancy check.",
+    "auto": "Auto",
+    "manual_touch": "Bank presentation and negotiation",
+    "blocking_risk": "High",
+    "systems": "Bank SWIFT, Bolero"
+  },
+  {
+    "step": 15,
+    "touchpoint": "Bill of lading",
+    "description": "Receives draft from carrier. Validates 32 data points.",
+    "auto": "Auto",
+    "manual_touch": "Telex release approval",
+    "blocking_risk": "Medium",
+    "systems": "Carrier systems, INTTRA"
+  },
+  {
+    "step": 16,
+    "touchpoint": "In-transit tracking",
+    "description": "Aggregates carrier, port, customs status. Alerts on delays.",
+    "auto": "Auto",
+    "manual_touch": "Exception response",
+    "blocking_risk": "Low",
+    "systems": "Carrier, port, customs APIs"
+  },
+  {
+    "step": 17,
+    "touchpoint": "Import customs clearance",
+    "description": "Shares docs with importer/broker. Tracks clearance status.",
+    "auto": "Auto",
+    "manual_touch": "Broker coordination",
+    "blocking_risk": "Medium",
+    "systems": "Destination customs, broker"
+  },
+  {
+    "step": 18,
+    "touchpoint": "Duty drawback & post-entry",
+    "description": "Identifies eligible claims. Tracks filing deadlines.",
+    "auto": "Auto",
+    "manual_touch": "Claim submission review",
+    "blocking_risk": "Low",
+    "systems": "Customs drawback system"
+  }
+]
